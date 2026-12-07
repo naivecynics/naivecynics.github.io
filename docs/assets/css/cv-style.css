@@ -8,15 +8,14 @@
 }
 
 /* Header Styles */
-.cv-header {
-  margin-bottom: 2rem;
-  border-bottom: 2px solid var(--global-divider-color);
-  padding-bottom: 1rem;
-}
-
 .cv-header h1 {
   margin-bottom: 0.5rem;
   color: var(--global-text-color);
+}
+
+.cv-header .cv-contact {
+  border-top: 2px solid var(--global-divider-color);
+  padding-top: .75rem;
 }
 
 .cv-contact-info {

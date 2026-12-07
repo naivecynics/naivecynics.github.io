@@ -1,6 +1,6 @@
 - id: diffugue
   name: "Diffugue: Discrete Diffusion Language Modeling for Symbolic Music Representation and Generation"
-  publisher: arXiv
+  publisher: Preprint
   releaseDate: "2026"
   authors:
     - Langchu Huang
@@ -19,5 +19,5 @@
       url: /Diffugue/
     - label: GitHub
       url: https://github.com/naivecynics/Diffugue
-    - label: Hugging Face
+    - label: HF
       url: https://huggingface.co/naivecynics/Diffugue

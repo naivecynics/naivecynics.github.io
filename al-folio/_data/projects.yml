@@ -1,6 +1,8 @@
 - name: Diffugue
   date: "2026"
   url: /Diffugue/
+  thumbnail: /assets/img/diffugue.webp
+  thumbnailAlt: Diffugue demo showing masked score regions and decoded notation
   description: Discrete diffusion for symbolic music representation and generation.
   links:
     - label: arXiv
@@ -8,9 +10,17 @@
 - name: "DAMN: Delta-Absolute Modeling with Nested Transformers"
   date: "2026"
   url: https://github.com/naivecynics/MIREX2026-DAMN
+  thumbnail: /assets/img/damn.webp
+  thumbnailAlt: DAMN piano-roll examples showing prompts and generated continuations
+  thumbnailUrl: https://futuremirex.com/demos/symbolic-music-generation-2026/
   description: A symbolic piano continuation model submitted to MIREX 2026. It generates a twelve-bar continuation from a four-bar prompt.
   links:
     - label: MIREX results
       url: "https://music-ir.org/mirex/wiki/2026:Symbolic_Music_Generation_Results"
     - label: Listening demo
       url: https://futuremirex.com/demos/symbolic-music-generation-2026/
+- name: primary-tmux
+  date: "2025"
+  url: https://github.com/naivecynics/primary-tmux
+  preview: terminal
+  description: Matching Catppuccin-inspired status lines for tmux and Neovim's Lualine, with command-aware window icons.

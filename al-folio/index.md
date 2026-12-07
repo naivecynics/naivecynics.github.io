@@ -2,6 +2,7 @@
 layout: about
 permalink: /
 title: about
+name_zh: 黄朗初
 social: true
 selected_papers:
   - diffugue

@@ -15,8 +15,21 @@ redirect_from:
     {% assign portfolio_projects = site.data.cv.portfolio | where_exp: "item", "item.category != 'music'" %}
     {% assign projects = site.data.projects | concat: portfolio_projects %}
     {% for project in projects %}
-      <li>
-        <time datetime="{{ project.date | escape }}">{{ project.date | escape }}</time>
+      <li{% if project.thumbnail or project.preview %} class="project-with-thumbnail"{% endif %}>
+        {% if project.preview == 'terminal' %}
+          <a class="project-thumbnail project-thumbnail--terminal" href="{{ project.url | escape }}" aria-label="primary-tmux on GitHub">
+            <span class="terminal-preview" aria-hidden="true">
+              <span class="terminal-preview-line"><b>tmux</b><span>zsh</span></span>
+              <span class="terminal-preview-line"><b>nvim</b><span>main</span></span>
+            </span>
+          </a>
+        {% elsif project.thumbnail %}
+          <a class="project-thumbnail{% if project.preview == 'logo' %} project-thumbnail--logo{% endif %}" href="{{ project.thumbnailUrl | default: project.url | escape }}">
+            <img src="{{ project.thumbnail | relative_url }}" alt="{{ project.thumbnailAlt | default: project.name | escape }}" loading="lazy" decoding="async">
+          </a>
+        {% else %}
+          <time datetime="{{ project.date | escape }}">{{ project.date | escape }}</time>
+        {% endif %}
         <div>
           <h2>
             {% if project.url %}
@@ -25,6 +38,9 @@ redirect_from:
               {{ project.name | escape }}
             {% endif %}
           </h2>
+          {% if project.thumbnail or project.preview %}
+            <time datetime="{{ project.date | escape }}">{{ project.date | escape }}</time>
+          {% endif %}
           <p class="work-summary">{{ project.description | escape }}</p>
           {% if project.links %}
             <div class="selected-paper-meta">

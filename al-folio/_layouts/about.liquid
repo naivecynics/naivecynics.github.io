@@ -5,11 +5,11 @@ layout: default
   <header class="post-header">
     <h1 class="post-title">
       {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
+        {% include site-name.liquid %}
       {% else %}
         {{ site.title }}
       {% endif %}
+      {% if page.name_zh %}<span lang="zh-Hans" class="d-inline-block">{{ page.name_zh | escape }}</span>{% endif %}
     </h1>
     {% if page.subtitle %}<p class="desc">{{ page.subtitle }}</p>{% endif %}
   </header>
@@ -35,6 +35,18 @@ layout: default
         {% if page.profile.more_info %}
           <div class="more-info">{{ page.profile.more_info }}</div>
         {% endif %}
+        {% if page.social %}
+          <div class="social profile-contact">
+            <div class="contact-icons">
+              <a href="mailto:{{ site.email }}" aria-label="Email" title="Email"><i class="contact-email" aria-hidden="true"></i></a>
+              <a href="{{ site.github_url }}" aria-label="GitHub" title="GitHub"><i class="contact-github" aria-hidden="true"></i></a>
+              {% if site.orcid_url %}
+                <a href="{{ site.orcid_url | escape }}" aria-label="ORCID" title="ORCID"><i class="contact-orcid" aria-hidden="true"></i></a>
+              {% endif %}
+            </div>
+            {% if site.contact_note %}<div class="contact-note">{{ site.contact_note }}</div>{% endif %}
+          </div>
+        {% endif %}
       </div>
     {% endif %}
 
@@ -59,18 +71,6 @@ layout: default
     <!-- Selected papers -->
     {% if page.selected_papers %}
       {% include selected_papers.liquid %}
-    {% endif %}
-
-    <!-- Social -->
-    {% if page.social %}
-      <div class="social">
-        <div class="contact-icons">
-          <a href="mailto:{{ site.email }}" aria-label="Email" title="Email"><i class="contact-email" aria-hidden="true"></i></a>
-          <a href="{{ site.github_url }}" aria-label="GitHub" title="GitHub"><i class="contact-github" aria-hidden="true"></i></a>
-        </div>
-
-        <div class="contact-note">{{ site.contact_note }}</div>
-      </div>
     {% endif %}
 
     {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}

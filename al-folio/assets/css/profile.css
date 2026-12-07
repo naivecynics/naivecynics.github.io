@@ -6,7 +6,11 @@
 .cv-container .cv-section h2,
 .cv-container .cv-header h1 {
   color: var(--global-text-color);
+  font-weight: 400;
 }
+
+.navbar-site-name { font-weight: 400; }
+.site-given-name { font-weight: 700; }
 
 .cv-container a {
   color: var(--global-theme-color);
@@ -44,10 +48,17 @@
 
 .social .contact-icons {
   display: flex;
+  flex-flow: row nowrap;
   justify-content: center;
   gap: .5rem;
   margin-top: 1.75rem;
   font-size: 1.25rem;
+}
+
+.profile-contact .contact-icons {
+  justify-content: flex-start;
+  margin-inline-start: -.625rem;
+  margin-top: .25rem;
 }
 
 .contact-icons a {
@@ -69,6 +80,11 @@
 .contact-github::before {
   font-family: Profile Brand Icons;
   content: "\f09b";
+}
+
+.contact-orcid::before {
+  font-family: Profile Brand Icons;
+  content: "\f8d2";
 }
 
 .selected-publications {
@@ -162,14 +178,201 @@ html[data-theme="dark"] .profile-theme-icon::before {
   border-bottom: 1px solid var(--global-divider-color);
 }
 
-.project-list h2 {
+.project-list h2,
+.project-list h3 {
   margin: 0;
   font-size: 1.1rem;
   font-weight: 600;
 }
 
+.performances-heading {
+  margin-bottom: 0;
+  font-size: 1.375rem;
+}
+
+.performances-list { margin-top: .5rem; }
+.performances-list > li:first-child { padding-top: .375rem; }
+
+.project-list > .project-with-thumbnail {
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  align-items: start;
+  gap: 1.25rem;
+}
+
+.project-thumbnail {
+  display: block;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 6px;
+  box-shadow: 0 2px 9px rgb(0 0 0 / 16%);
+}
+
+.project-thumbnail img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-thumbnail--logo,
+.project-thumbnail--terminal {
+  display: grid;
+  place-items: center;
+}
+
+.project-thumbnail--logo { background: #1b3657; }
+
+.project-thumbnail--logo img {
+  width: 62%;
+  height: auto;
+  object-fit: contain;
+}
+
+.project-thumbnail--terminal {
+  background: #232634;
+  text-decoration: none;
+}
+
+.project-thumbnail--terminal:hover { text-decoration: none; }
+
+.terminal-preview {
+  display: grid;
+  gap: .4rem;
+  width: 84%;
+  font: .75rem/1.2 ui-monospace, monospace;
+}
+
+.terminal-preview-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .15rem .35rem;
+  background: #303446;
+  color: #a6d189;
+}
+
+.terminal-preview-line b {
+  background: #e78284;
+  color: #232634;
+  padding: .225rem .3rem;
+}
+
+.terminal-preview-line + .terminal-preview-line b { background: #8caaee; }
+
+.repo-page {
+  --repo-link: #0969da;
+}
+
+html[data-theme="dark"] .repo-page {
+  --repo-link: #69acff;
+}
+
+.repo-account {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .875rem 1.25rem;
+  padding: 1rem 0 1.5rem;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.repo-avatar {
+  border: 1px solid var(--global-divider-color);
+  border-radius: 50%;
+}
+
+.repo-identity > a,
+.repo-card h3 a {
+  color: var(--repo-link);
+  font-weight: 650;
+}
+
+.repo-identity i,
+.repo-symbol {
+  font-style: normal;
+}
+
+.repo-identity > span,
+.repo-account-stats dt,
+.repo-meta {
+  color: var(--global-text-color-light);
+  font-size: .875rem;
+}
+
+.repo-identity > span { display: block; }
+
+.repo-account-stats {
+  display: flex;
+  gap: 1.75rem;
+  margin: 0 0 0 auto;
+}
+
+.repo-account-stats dt { font-weight: 400; }
+.repo-account-stats dd { margin: 0; font-weight: 650; }
+.repo-collection { margin-top: 1.75rem; }
+.repo-collection h2 { font-size: 1.5rem; margin-bottom: .875rem; }
+
+.repo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .875rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.repo-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 1rem 1.125rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 8px;
+}
+
+.repo-card:hover,
+.repo-card:focus-within { border-color: var(--repo-link); }
+.repo-card h3 { font-size: 1.05rem; margin: 0 0 .55rem; overflow-wrap: anywhere; }
+.repo-card h3 a { display: inline-flex; align-items: baseline; gap: .5rem; }
+.repo-card p { margin: 0 0 1rem; }
+
+.repo-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .375rem 1rem;
+  margin: auto 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.repo-meta li { display: inline-flex; align-items: center; gap: .375rem; }
+.repo-symbol { color: var(--repo-link); font-family: Profile Solid Icons; }
+.repo-symbol-book::before { content: "\f02d"; }
+.repo-symbol-star::before { content: "\f005"; }
+.repo-symbol-fork::before { content: "\f126"; }
+
+.repo-language {
+  width: .65rem;
+  height: .65rem;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.repo-language-python { color: #3572a5; }
+.repo-language-typescript { color: #3178c6; }
+.repo-language-lua { color: #8264c8; }
+
 @media (max-width: 575px) {
+  .terminal-preview { font-size: .6rem; }
+  .repo-grid { grid-template-columns: minmax(0, 1fr); }
+  .repo-account-stats { flex-basis: 100%; margin-left: 0; }
+
   .project-list > li {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project-list > .project-with-thumbnail {
+    grid-template-columns: 4.75rem minmax(0, 1fr);
+    gap: .875rem;
   }
 }

@@ -3,12 +3,12 @@ layout: default
 title: cv
 permalink: /cv-json/
 nav: true
-nav_order: 4
+nav_order: 5
 redirect_from:
   - /resume-json
 ---
 
-<link rel="stylesheet" href="{{ '/assets/css/cv-style.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/cv-style.css' | relative_url }}?v=2">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 
 <style>

@@ -3,7 +3,10 @@
   <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
     <div class="container">
       <a class="navbar-brand" href="{{ '/' | relative_url }}" aria-label="Home" title="Home">
-        <span aria-hidden="true">&#127925;</span>
+        <span aria-hidden="true">&#127932;</span>
+        {% unless page.permalink == '/' or page.permalink == '/cv-json/' %}
+          <span class="navbar-site-name">{% include site-name.liquid %}</span>
+        {% endunless %}
       </a>
       <!-- Navbar Toggle -->
       <button

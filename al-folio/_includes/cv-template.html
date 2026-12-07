@@ -3,7 +3,7 @@
 <div class="cv-container">
   <!-- Basic Information -->
   <div class="cv-section cv-header">
-    <h1>{{ cv.basics.name }}</h1>
+    <h1>{% include site-name.liquid %}</h1>
     {% if cv.basics.label %}
     <h2>{{ cv.basics.label }}</h2>
     {% endif %}
@@ -102,7 +102,8 @@
 <div class="cv-section">
   <h2>Experience</h2>
   <ul class="cv-list">
-    {% for work in cv.work %}
+    {% assign work_by_start_date = cv.work | sort: 'startDate' | reverse %}
+    {% for work in work_by_start_date %}
     <li class="cv-item">
       <div class="cv-item-header">
         <div class="cv-item-title">

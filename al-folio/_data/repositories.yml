@@ -1,0 +1,24 @@
+login: naivecynics
+avatar: https://avatars.githubusercontent.com/u/118180228?v=4&s=112
+public_repos: 21
+followers: 7
+featured:
+  - name: Diffugue
+    description: Discrete diffusion for symbolic music representation and generation.
+    stars: 0
+    forks: 0
+  - name: MIREX2026-DAMN
+    description: Symbolic piano continuation with nested transformers for MIREX 2026.
+    language: Python
+    stars: 1
+    forks: 0
+  - name: SVSmate
+    description: A VS Code extension that brings SUSTech coursework and assignments into the editor.
+    language: TypeScript
+    stars: 21
+    forks: 0
+  - name: primary-tmux
+    description: Matching primary-color themes for tmux and lualine.
+    language: Lua
+    stars: 23
+    forks: 7

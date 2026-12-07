@@ -1,0 +1,39 @@
+---
+layout: default
+title: repositories
+permalink: /repositories/
+nav: true
+nav_order: 3
+---
+{% assign github = site.data.repositories %}
+<div class="post repo-page">
+  <header class="post-header"><h1 class="post-title">{{ page.title }}</h1></header>
+  <section class="repo-account" aria-label="GitHub profile">
+    <img class="repo-avatar" src="{{ github.avatar | escape }}" alt="" width="56" height="56">
+    <div class="repo-identity">
+      <a href="{{ site.github_url }}"><i class="contact-github" aria-hidden="true"></i> {{ site.first_name }} {{ site.last_name }}</a>
+      <span>@{{ github.login | escape }}</span>
+    </div>
+    <dl class="repo-account-stats">
+      <div><dt>Public repos</dt><dd>{{ github.public_repos }}</dd></div>
+      <div><dt>Followers</dt><dd>{{ github.followers }}</dd></div>
+    </dl>
+  </section>
+
+  <section class="repo-collection" aria-labelledby="repo-list-title">
+    <h2 id="repo-list-title">GitHub Repositories</h2>
+    <ul class="repo-grid">
+      {% for repo in github.featured %}
+        <li class="repo-card">
+          <h3><a href="{{ site.github_url }}/{{ repo.name | escape }}"><i class="repo-symbol repo-symbol-book" aria-hidden="true"></i>{{ repo.name | escape }}</a></h3>
+          <p>{{ repo.description | escape }}</p>
+          <ul class="repo-meta">
+            {% if repo.language %}<li><span class="repo-language repo-language-{{ repo.language | downcase }}" aria-hidden="true"></span>{{ repo.language }}</li>{% endif %}
+            <li><i class="repo-symbol repo-symbol-star" aria-hidden="true"></i><span>{{ repo.stars }} <span class="sr-only">stars</span></span></li>
+            <li><i class="repo-symbol repo-symbol-fork" aria-hidden="true"></i><span>{{ repo.forks }} <span class="sr-only">forks</span></span></li>
+          </ul>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+</div>

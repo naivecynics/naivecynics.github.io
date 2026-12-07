@@ -10,10 +10,12 @@
       url: https://futuremirex.com/portal/wp-content/uploads/2026/symbolic-music-generation/DAMN.pdf
     - label: GitHub
       url: https://github.com/naivecynics/MIREX2026-DAMN
-    - label: Hugging Face
+    - label: HF
       url: https://huggingface.co/naivecynics/MIREX2026-DAMN
     - label: Results
       url: "https://music-ir.org/mirex/wiki/2026:Symbolic_Music_Generation_Results"
+    - label: Poster
+      url: https://futuremirex.com/portal/wp-content/uploads/2026/MIREX2026_TC_poster_1_results.pdf
     - label: Audio Demo
       url: https://futuremirex.com/demos/symbolic-music-generation-2026/
   summary: System report for the MIREX 2026 Symbolic Music Generation task.
