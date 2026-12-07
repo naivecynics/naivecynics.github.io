@@ -1,0 +1,23 @@
+- id: diffugue
+  name: "Diffugue: Discrete Diffusion Language Modeling for Symbolic Music Representation and Generation"
+  publisher: arXiv
+  releaseDate: "2026"
+  authors:
+    - Langchu Huang
+    - Yang Xu
+  summary: Diffugue models interleaved ABC scores with discrete diffusion, using nearby measures and preserved voices for score infilling. Its bidirectional backbone can also be used as a frozen encoder for score classification.
+  links:
+    - label: Abs
+      url: https://arxiv.org/abs/2612.06339
+    - label: DOI
+      url: https://doi.org/10.48550/arXiv.2612.06339
+    - label: HTML
+      url: https://arxiv.org/html/2612.06339v1
+    - label: PDF
+      url: https://arxiv.org/pdf/2612.06339
+    - label: Project
+      url: /Diffugue/
+    - label: GitHub
+      url: https://github.com/naivecynics/Diffugue
+    - label: Hugging Face
+      url: https://huggingface.co/naivecynics/Diffugue

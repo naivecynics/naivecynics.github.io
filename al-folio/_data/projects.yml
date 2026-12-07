@@ -1,0 +1,16 @@
+- name: Diffugue
+  date: "2026"
+  url: /Diffugue/
+  description: Discrete diffusion for symbolic music representation and generation.
+  links:
+    - label: arXiv
+      url: https://arxiv.org/abs/2612.06339
+- name: "DAMN: Delta-Absolute Modeling with Nested Transformers"
+  date: "2026"
+  url: https://github.com/naivecynics/MIREX2026-DAMN
+  description: A symbolic piano continuation model submitted to MIREX 2026. It generates a twelve-bar continuation from a four-bar prompt.
+  links:
+    - label: MIREX results
+      url: "https://music-ir.org/mirex/wiki/2026:Symbolic_Music_Generation_Results"
+    - label: Listening demo
+      url: https://futuremirex.com/demos/symbolic-music-generation-2026/

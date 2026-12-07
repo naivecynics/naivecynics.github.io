@@ -1,0 +1,175 @@
+.cv-contact,
+.cv-profiles {
+  overflow-wrap: anywhere;
+}
+
+.cv-container .cv-section h2,
+.cv-container .cv-header h1 {
+  color: var(--global-text-color);
+}
+
+.cv-container a {
+  color: var(--global-theme-color);
+}
+
+@media (max-width: 575px) {
+  .cv-container .cv-item-header {
+    flex-wrap: wrap;
+    gap: .25rem 1rem;
+  }
+}
+.profile img[src$="profile-performance.jpg"] {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 12% center;
+}
+
+.profile .more-info p {
+  display: block;
+}
+
+@font-face {
+  font-family: Profile Solid Icons;
+  src: url("../webfonts/fa-solid-900.woff2") format("woff2");
+  font-display: block;
+}
+
+@font-face {
+  font-family: Profile Brand Icons;
+  src: url("../webfonts/fa-brands-400.woff2") format("woff2");
+  font-display: block;
+}
+
+.social .contact-icons {
+  display: flex;
+  justify-content: center;
+  gap: .5rem;
+  margin-top: 1.75rem;
+  font-size: 1.25rem;
+}
+
+.contact-icons a {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.contact-icons i {
+  font-style: normal;
+}
+
+.contact-email::before {
+  font-family: Profile Solid Icons;
+  content: "\f0e0";
+}
+
+.contact-github::before {
+  font-family: Profile Brand Icons;
+  content: "\f09b";
+}
+
+.selected-publications {
+  clear: both;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--global-divider-color);
+}
+
+.selected-paper {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  align-items: start;
+  gap: .4rem 1rem;
+}
+
+.selected-paper-venue {
+  justify-self: start;
+  padding: .15rem .45rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 4px;
+  font-size: .78rem;
+}
+
+.venue-line {
+  white-space: nowrap;
+}
+
+.selected-paper-meta {
+  margin-top: .25rem;
+  font-size: .85rem;
+}
+
+.publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin-top: .55rem;
+}
+
+.publication-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.9rem;
+  padding: .15rem .65rem;
+  border: 1px solid var(--global-text-color-light);
+  border-radius: 3px;
+  color: var(--global-text-color);
+  font-size: .8rem;
+}
+
+.publication-links a:hover,
+.publication-links a:focus-visible {
+  border-color: var(--global-theme-color);
+  color: var(--global-theme-color);
+  text-decoration: none;
+}
+
+@media (max-width: 575px) {
+  .selected-paper {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.profile-theme-icon {
+  font-family: Profile Solid Icons;
+  font-style: normal;
+}
+
+.profile-theme-icon::before {
+  content: "\f186";
+}
+
+html[data-theme="dark"] .profile-theme-icon::before {
+  content: "\f185";
+}
+
+.work-summary {
+  margin: .4rem 0 0;
+}
+
+.project-list {
+  margin-top: 2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.project-list > li {
+  display: grid;
+  grid-template-columns: 4rem minmax(0, 1fr);
+  gap: .25rem 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.project-list h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+@media (max-width: 575px) {
+  .project-list > li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

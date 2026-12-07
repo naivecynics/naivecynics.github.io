@@ -1,0 +1,19 @@
+- id: damn
+  name: "DAMN: Delta-Absolute Modeling with Nested Transformers for Symbolic Music Generation"
+  publisher: System Description
+  releaseDate: "2026"
+  authors:
+    - Langchu Huang
+    - Yang Xu
+  links:
+    - label: PDF
+      url: https://futuremirex.com/portal/wp-content/uploads/2026/symbolic-music-generation/DAMN.pdf
+    - label: GitHub
+      url: https://github.com/naivecynics/MIREX2026-DAMN
+    - label: Hugging Face
+      url: https://huggingface.co/naivecynics/MIREX2026-DAMN
+    - label: Results
+      url: "https://music-ir.org/mirex/wiki/2026:Symbolic_Music_Generation_Results"
+    - label: Audio Demo
+      url: https://futuremirex.com/demos/symbolic-music-generation-2026/
+  summary: System report for the MIREX 2026 Symbolic Music Generation task.

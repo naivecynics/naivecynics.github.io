@@ -1,0 +1,24 @@
+---
+layout: default
+title: music
+permalink: /music/
+nav: true
+nav_order: 3
+---
+<div class="post">
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title }}</h1>
+  </header>
+  {% assign performances = site.data.cv.portfolio | where: "category", "music" | concat: site.data.performances | sort: "date" | reverse %}
+  <ul class="project-list">
+    {% for performance in performances %}
+      <li>
+        <time datetime="{{ performance.date | escape }}">{{ performance.date | slice: 0, 4 }}</time>
+        <div>
+          <h2><a href="{{ performance.url | escape }}">{{ performance.name | escape }}</a></h2>
+          <p class="work-summary">{{ performance.description | escape }}</p>
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+</div>

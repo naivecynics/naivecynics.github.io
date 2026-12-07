@@ -1,0 +1,17 @@
+title: blank
+first_name: Langchu
+last_name: Huang
+lang: en
+url: https://naivecynics.github.io
+baseurl: ""
+email: langchuhuang@gmail.com
+github_url: https://github.com/naivecynics
+max_width: 930px
+navbar_fixed: true
+footer_fixed: false
+enable_darkmode: true
+footer_text: '<a href="https://github.com/alshedivat/al-folio">al-folio</a>'
+include:
+  - .nojekyll
+plugins:
+  - jekyll-redirect-from

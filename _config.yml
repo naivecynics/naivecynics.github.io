@@ -158,6 +158,8 @@ include:
   - _pages
   - files
 exclude:
+  - al-folio
+  - docs
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

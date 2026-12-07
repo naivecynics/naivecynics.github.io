@@ -1,0 +1,194 @@
+{
+  "basics": {
+    "name": "Langchu Huang",
+    "email": "langchuhuang@gmail.com",
+    "website": "https://naivecynics.github.io",
+    "location": {
+      "address": "SUSTech",
+      "city": "Shenzhen",
+      "region": "Guangdong",
+      "countryCode": "CN"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "naivecynics",
+        "url": "https://github.com/naivecynics"
+      }
+    ]
+  },
+  "education": [
+    {
+      "institution": "College of Engineering, Southern University of Science and Technology (SUSTech)",
+      "area": "Computer Science and Technology",
+      "studyType": "B.E.",
+      "startDate": "2022.09.01",
+      "endDate": "2026.08.31",
+      "gpa": "3.8 / 4.0 (91 / 100)",
+      "courses": [ "NLP (A+)", "ML (A)", "DL (A-)", "AI (A-)" ],
+      "advisor": "Prof. Yang Xu",
+      "interest": [ "Music Information Retrieval", "Natural Language Processing", "Symbolic Music" ]
+    },
+    {
+      "institution": "School of Engineering, Hong Kong University of Science and Technology (HKUST)",
+      "area": "Exchange Program",
+      "studyType": "Non-degree",
+      "startDate": "2025.09.01",
+      "endDate": "2025.12.31",
+      "courses": ["Elective coursework in music theory and composition"]
+    }
+  ],
+  "work": [
+    {
+      "company": "College of Engineering, Southern University of Science and Technology",
+      "position": "Undergraduate Research",
+      "startDate": "2024.09.01",
+      "endDate": "2024.12.31",
+      "summary": "Investigated how paralinguistic signals in dialogue corpora influence the representation learning and downstream task performance of fine-tuned language models."
+    },
+    {
+      "company": "Department of Electrical and Computer Engineering, North Carolina State University",
+      "position": "Research Assistant",
+      "startDate": "2025.07.01",
+      "endDate": "2025.08.31",
+      "url": "https://github.com/naivecynics/ABCD-Poster/blob/main/poster.pdf",
+      "summary": "Conducted research in the ARoS Lab under Prof. Edgar Lobaton. Designed a data collection protocol and built a dual-modal cough-speech dataset using both air and bone conduction microphones. Developed a dual-path contrastive learning architecture for robust cough-speech detection."
+    },
+    {
+      "company": "School of Engineering, Hong Kong University of Science and Technology",
+      "position": "Visiting Research Student",
+      "startDate": "2025.08.01",
+      "endDate": "2025.11.30",
+      "summary": "Addressed long-context challenges in multitrack symbolic music modeling by developing a multitrack symbolic music tokenizer to design compact discrete representations for symbolic music understanding and generation. The work explored residual vector quantization, interleaved ABC notation, and multimodal alignment for controllable, musically coherent outputs."
+    },
+    {
+      "company": "Lyra Lab, Tencent Music Entertainment",
+      "position": "Research Intern",
+      "startDate": "2025.11.01",
+      "endDate": "2026.05.31",
+      "highlights": [
+        "Developed LyricMidi, a lyric-aware symbolic music foundation model with attribute-wise masked pretraining and hybrid music-language embeddings, improving vocal-centric understanding while maintaining strong performance on symbolic music classification benchmarks.",
+        "Developed symbolic accompaniment generation systems that transform lead sheets into full piano arrangements and guitar tablature.",
+        "Pretrained a unified symbolic music foundation model across performance / score MIDI and ABC notation to support cross-modal downstream tasks such as transcription, PM2S, and conditional generation.",
+        "Developed an end-to-end generative PM2S system for translating performance MIDI into sheet music."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "id": "acl-backchannels",
+      "name": "Investigating the Representation of Backchannels and Fillers in Fine-tuned Language Models",
+      "publisher": "ACL 2026 Main Conference",
+      "releaseDate": "2026",
+      "authors": ["Yu Wang", "Leyi Lao", "Langchu Huang", "Gabriel Skantze", "Yang Xu", "Hendrik Buschmeier" ],
+      "website": "https://arxiv.org/abs/2509.20237",
+      "links": [
+        { "label": "Abs", "url": "https://aclanthology.org/2026.acl-long.241/" },
+        { "label": "DOI", "url": "https://doi.org/10.18653/v1/2026.acl-long.241" },
+        { "label": "HTML", "url": "https://arxiv.org/html/2509.20237" },
+        { "label": "PDF", "url": "https://aclanthology.org/2026.acl-long.241.pdf" }
+      ],
+      "summary": "This work investigates how fine-tuning strategies enhance language models’ ability to represent and generate backchannels and fillers in dialogue. Empirical analyses demonstrate improved clustering quality and more human-like language generation, showcasing the potential for adapting general LMs into pragmatic-aware conversational models."
+    },
+    {
+      "name": "LyricMidi: Joint Music–Language Pretraining for Symbolic Music Understanding",
+      "publisher": "Preprint",
+      "releaseDate": "2025",
+      "authors": [ "Langchu Huang", "Yiliang Jiang", "Ying Chen", "Lincheng Kong", "Weifeng Zhao" ],
+      "summary": "This paper proposes a unified music–language pretraining framework that jointly models symbolic music events and lyrics. The model achieves consistent improvements on vocal-centric symbolic music understanding tasks while preserving general music representation performance."
+    }
+  ],
+  "awards": [
+    {
+      "title": "Academic Scholarship",
+      "issuer": "SUSTech",
+      "date": [ "2022", "2023", "2024" ]
+    },
+    {
+      "title": "Outstanding Graduate",
+      "issuer": "SUSTech",
+      "date": [ "2026" ]
+    },
+    {
+      "title": "First Prize",
+      "issuer": "7th Guangdong Provincial University Student Art Exhibition, for Mahler Piano Quartet in A Minor",
+      "date": [ "2023" ]
+    },
+    {
+      "title": "Second Prize",
+      "issuer": "Chamber Music (Non-Major Division), 3rd GBA College Student Art Festival",
+      "date": [ "2024" ]
+    }
+  ],
+  "portfolio": [
+    {
+      "name": "Chamber Music Performance – Gustav Mahler: Piano Quartet in A Minor",
+      "category": "music",
+      "date": "2024",
+      "url": "https://youtu.be/nnQLO21VEGA",
+      "description": "Chamber music performance as pianist in Gustav Mahler’s Piano Quartet in A Minor."
+    },
+    {
+      "name": "SVSmate – A VS Code Extension for SUSTech Students",
+      "date": "2025",
+      "url": "https://naivecynics.github.io/SVSmate/",
+      "description": "Designed and implemented an extension to integrate school academic services into developers' workflow."
+    },
+    {
+      "name": "ABCD: Air-Bone Cough Contrastive Detector for Dual-Path Edge Audio Health Monitoring",
+      "date": "2025",
+      "url": "https://github.com/naivecynics/ABCD-Poster/blob/main/poster.pdf",
+      "description": "A dual-path health monitoring system using both air conduction and bone conduction audio signal. Developed during internship at NCSU ECE."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Programming",
+      "keywords": ["Python", "C++", "TypeScript", "LaTeX", "Lua"]
+    },
+    {
+      "name": "Music",
+      "keywords": ["Piano", "Chamber Music Performance", "Music Theory and Notation"]
+    }
+  ],
+  "languages": [
+    { "language": "Cantonese", "fluency": "native" },
+    { "language": "Mandarin", "fluency": "native" },
+    { "language": "English", "fluency": "fluent" }
+  ],
+  "certificates": [
+    { "name": "TOEFL (MyBest)", "score": "100 (R 25, L 27, S 23, W 25)" },
+    { "name": "GRE", "score": "317 (V 152, Q 165)" }
+  ],
+  "leadership": [
+    {
+      "title": "President, MovieSalon Club",
+      "organization": "SUSTech",
+      "startDate": "2023.07",
+      "endDate": "2024.07"
+    },
+    {
+      "title": "President, Camerata Coffee Club",
+      "organization": "SUSTech",
+      "startDate": "2023.07",
+      "endDate": "2024.07"
+    }
+  ],
+  "teaching": [
+    {
+      "name": "Acoustics and Music Teaching for Rural Children",
+      "description": "Volunteer Teacher in Lianping Teaching Support Program, providing introductory acoustics and music lessons to rural primary school students",
+      "date": ["2023.07"]
+    },
+    {
+      "name": "Volunteer Guide and Interpreter",
+      "description": "University of San Francisco Shenzhen Summer Program",
+      "date": ["2025.06"]
+    },
+    {
+      "name": "Piano and Music Theory Tutoring",
+      "description": "Provided individualized private instruction to children and adolescents for 2 years, focusing on fundamental to intermediate performance skills and music literacy",
+      "date": ["2024", "2025"]
+    }
+  ]
+}
