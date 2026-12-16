@@ -1,0 +1,376 @@
+<!doctype html><html lang="en">
+  <!-- Head -->
+  <head>
+
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>正二十面体上的三和弦 | Langchu Huang</title>
+<script src="/assets/js/profile-theme.js"></script>
+<link rel="stylesheet" href="/assets/css/tailwind.css">
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="stylesheet" href="/assets/css/profile.css?v=12">
+
+  </head>
+
+  <!-- Body -->
+  <body class="fixed-top-nav sticky-bottom-footer">
+    <!-- Header -->
+    <header>
+  <!-- Nav Bar -->
+  <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation">
+    <div class="container">
+      <a class="navbar-brand" href="/" aria-label="Home" title="Home">
+        <span aria-hidden="true">&#127932;</span>
+
+          <span class="navbar-site-name"><strong class="site-given-name">Langchu</strong> Huang
+</span>
+
+      </a>
+      <!-- Navbar Toggle -->
+      <button
+        class="navbar-toggler collapsed navbar-toggler-main"
+        type="button"
+        data-nav-toggle="navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar top-bar"></span>
+        <span class="icon-bar middle-bar"></span>
+        <span class="icon-bar bottom-bar"></span>
+      </button>
+
+      <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav">
+        <ul class="navbar-nav navbar-menu-list flex-nowrap">
+
+
+          <!-- About -->
+          <li class="nav-item ">
+            <a class="nav-link" href="/">about
+
+            </a>
+          </li>
+
+          <!-- Other pages -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/publications/">publications
+
+                  </a>
+                </li>
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/projects/">projects
+
+                  </a>
+                </li>
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/repositories/">repositories
+
+                  </a>
+                </li>
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/music/">music
+
+                  </a>
+                </li>
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/cv-json/">cv
+
+                  </a>
+                </li>
+
+
+
+
+
+
+                <li class="nav-item active">
+                  <a class="nav-link" href="/blog/">blog
+
+                      <span class="sr-only">(current)</span>
+
+                  </a>
+                </li>
+
+
+
+
+
+            <!-- Toogle theme mode -->
+            <li class="toggle-container">
+              <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme">
+                <i class="profile-theme-icon" aria-hidden="true"></i>
+              </button>
+            </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+</header>
+
+
+    <!-- Content -->
+    <div class="container mt-5" role="main">
+
+        <link rel="stylesheet" href="./article.css">
+<article class="post icosahedron" lang="zh">
+
+<header class="post-header"><h1 class="post-title" id="正二十面体上的三和弦">正二十面体上的三和弦</h1>
+<p class="post-meta">Langchu Huang · <time datetime="2026-12-14">2026 年 12 月 14 日</time> · <a href="./index.html">English</a></p></header>
+<hr>
+<div class="post-content">
+<p>给一款 D&amp;D 电子游戏里的 d20 做声音设计时，我发现了一件凑巧的事。二十面骰有十二个顶点，正好够放下十二平均律里的十二个音级。我给每个顶点分配一个音级，这样每个面就对应一个三音和弦。</p>
+<figure id="instrument">
+<iframe title="可弹奏的正二十面体" src="./demo.html?zh" width="100%" height="370">
+</iframe>
+<noscript>
+试听需要启用 JavaScript。下文列出了两种最优排法。
+</noscript>
+<figcaption><span class="fig">图 1</span>　顶点标有音名的二十面骰，骰面编号沿用 Chessex <a href="#ref8">[8]</a>。</figcaption>
+</figure>
+<p>为了让这颗骰子更动听一点，我试了几种不同的音级排列。一旦选定比较排法的标准，寻找最佳排列便成了一个优化问题。</p>
+<h2 id="数学模型">数学模型</h2>
+<p>把音排在三角格网上，已有很长的历史。在常见的平面音网（<em>Tonnetz</em>）上，一个音周围的六个三角形恰好对应含有这个音的三个大三和弦和三个小三和弦 <a href="#ref1">[1]</a>。正二十面体的每个顶点只与五个面相接。</p>
+<figure>
+<iframe title="平面音网" src="./demo.html?tonnetz&amp;zh" height="322" loading="lazy" style="height:322px"></iframe>
+<figcaption><span class="fig">图 2</span>　平面音网（Tonnetz）。</figcaption>
+</figure>
+<p>Imai、Dellby 和 Tanaka 研究过正二十面体上的音阶与和弦 <a href="#ref2">[2]</a>。Imai 在后续论文中继续讨论这一构造 <a href="#ref3">[3]</a>。相关工作还有 Imai 的 <em>Golden Tonnetz</em> <a href="#ref4">[4]</a> 和 Kornev 对和声进行的研究 <a href="#ref5">[5]</a>。</p>
+<p>记正二十面体的顶点集、棱集和面集为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>,</mo><mi>E</mi><mo>,</mo><mi>F</mi></mrow><annotation encoding="application/x-tex">V,E,F</annotation></semantics></math>。以 C 为 0，把十二个音级标在顶点上，得到双射 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ℓ</mi><mo>:</mo><mi>V</mi><mo>→</mo><msub><mi>ℤ</mi><mn>12</mn></msub></mrow><annotation encoding="application/x-tex">\ell:V\to\mathbb Z_{12}</annotation></semantics></math>。音级运算均按模 12 进行。每个面对应一个无序音级集合</p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mi>ℓ</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>f</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>ℓ</mi><mo stretchy="false" form="prefix">(</mo><mi>v</mi><mo stretchy="false" form="postfix">)</mo><mo>:</mo><mi>v</mi><mo>∈</mo><mi>f</mi><mo stretchy="false" form="postfix">}</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">C_\ell(f)=\{\ell(v):v\in f\}.</annotation></semantics></math></span></p>
+<p>例如，图 1 中的 20 号面对应 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>7</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">\{0,4,7\}</annotation></semantics></math>，即 C、E、G。模型不区分八度和音的排列顺序。</p>
+<h2 id="优化问题">优化问题</h2>
+<p>每种排法给出二十个和弦。对一颗公平的骰子而言，每个面出现的概率相同，因此可以用这二十个和弦的平均协和度来比较不同的排法。</p>
+<p>设 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo stretchy="false" form="prefix">(</mo><mi>C</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">s(C)</annotation></semantics></math> 为和弦 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> 的协和度评分。最大化一次投掷的期望得分，等价于最大化二十个面的总分</p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>s</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>ℓ</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><munder><mo>∑</mo><mrow><mi>f</mi><mo>∈</mo><mi>F</mi></mrow></munder><mi>s</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>C</mi><mi>ℓ</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>f</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">S_s(\ell)=\sum_{f\in F}s(C_\ell(f)).</annotation></semantics></math></span></p>
+<p>记所有双射 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ℓ</mi><mo>:</mo><mi>V</mi><mo>→</mo><msub><mi>ℤ</mi><mn>12</mn></msub></mrow><annotation encoding="application/x-tex">\ell:V\to\mathbb Z_{12}</annotation></semantics></math> 构成的集合为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℒ</mi><annotation encoding="application/x-tex">\mathcal L</annotation></semantics></math>。给定评分函数 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>，所求的最优排法满足</p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>ℓ</mi><mi>s</mi><mo>*</mo></msubsup><mo>∈</mo><mi>arg</mi><mo>&#8289;</mo><munder><mi>max</mi><mo>&#8289;</mo><mrow><mi>ℓ</mi><mo>∈</mo><mi>ℒ</mi></mrow></munder><msub><mi>S</mi><mi>s</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>ℓ</mi><mo stretchy="false" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">\ell_s^*\in\arg\max_{\ell\in\mathcal L} S_s(\ell).</annotation></semantics></math></span></p>
+<p>最优排法取决于评分函数的选择。前两项指标分别从音程关系和谐波结构估计协和度，第三项则衡量掷出大、小三和弦的概率。三者都不随试听音色而变。</p>
+<p><strong>音程类。</strong> 用 0 到 11 的整数表示音级，记 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>min</mi><mo>&#8289;</mo><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="prefix">|</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo stretchy="false" form="prefix">|</mo><mo>,</mo><mn>12</mn><mo>−</mo><mo stretchy="false" form="prefix">|</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo stretchy="false" form="prefix">|</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">d(a,b)=\min(|a-b|,12-|a-b|)</annotation></semantics></math>。将 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math> 中三对音的权重相加。Huron <a href="#ref6">[6]</a> 给音程类 1 到 6 的权重依次为</p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1.428</mn><mo>,</mo><mi>−</mi><mn>0.582</mn><mo>,</mo><mn>0.594</mn><mo>,</mo><mn>0.386</mn><mo>,</mo><mn>1.240</mn><mo>,</mo><mi>−</mi><mn>0.453</mn><mo stretchy="false" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">(-1.428,-0.582,0.594,0.386,1.240,-0.453).</annotation></semantics></math></span></p>
+<p>以 C 大三和弦为例，C–E、C–G、E–G 的音程类分别为 4、5、3，得分为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.386</mn><mo>+</mo><mn>1.240</mn><mo>+</mo><mn>0.594</mn><mo>=</mo><mn>2.220</mn></mrow><annotation encoding="application/x-tex">0.386+1.240+0.594=2.220</annotation></semantics></math>。</p>
+<p><strong>谐波性。</strong> 这里采用的评分改编自 Harrison 和 Pearce 的音级模型 <a href="#ref7">[7]</a>。将单音的前十二个谐波折叠到一个八度内，按 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>n</mi><mrow><mi>−</mi><mn>0.75</mn></mrow></msup><annotation encoding="application/x-tex">n^{-0.75}</annotation></semantics></math> 加权，以标准差为 6.83 音分的高斯核平滑，得到单音模板。按三个音级平移模板并相加，得到和弦频谱。</p>
+<p>将单音模板每次平移一音分，计算它与和弦频谱的循环互相关。把这 1,200 个值归一化为分布 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>。以 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math> 相对于均匀分布的 KL 散度作为评分，单位为比特。</p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo stretchy="false" form="prefix">(</mo><mi>C</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><munder><mo>∑</mo><mi>j</mi></munder><msub><mi>q</mi><mi>j</mi></msub><msub><mi>log</mi><mo>&#8289;</mo><mn>2</mn></msub><mo stretchy="false" form="prefix">(</mo><mn>1200</mn><msub><mi>q</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">s(C)=\sum_j q_j\log_2(1200q_j).</annotation></semantics></math></span></p>
+<p><strong>三和弦判定。</strong> 为这颗骰子，本文另设一项计数指标，只统计构成大、小三和弦的面。大、小三和弦各有十二个。以根音 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> 表示，这二十四个和弦构成集合</p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝒯</mi><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mo stretchy="false" form="prefix">{</mo><mi>r</mi><mo>,</mo><mi>r</mi><mo>+</mo><mi>t</mi><mo>,</mo><mi>r</mi><mo>+</mo><mn>7</mn><mo stretchy="false" form="postfix">}</mo><mo>:</mo><mi>r</mi><mo>∈</mo><msub><mi>ℤ</mi><mn>12</mn></msub><mo>,</mo><mspace width="0.222em"></mspace><mi>t</mi><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo stretchy="false" form="postfix">}</mo><mo stretchy="false" form="postfix">}</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">\mathcal T=\{\{r,r+t,r+7\}:r\in\mathbb Z_{12},\ t\in\{3,4\}\}.</annotation></semantics></math></span></p>
+<p>若 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><mo>∈</mo><mi>𝒯</mi></mrow><annotation encoding="application/x-tex">C\in\mathcal T</annotation></semantics></math>，记 1 分，否则记 0 分。此时总分 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>ℓ</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T(\ell)</annotation></semantics></math> 等于大、小三和弦所占的面数，下文称这些面为三和弦面。</p>
+<p>三种评分也可以同时考察。若一种排法在三项得分上均不低于另一种，且至少一项更高，则称前者支配后者。所有不受支配的排法构成帕累托最优集。</p>
+<h2 id="分析">分析</h2>
+<h3 id="随机标号与局部上界">随机标号与局部上界</h3>
+<p>若等概率地随机标号，每个面取到 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mfrac linethickness="0"><mn>12</mn><mn>3</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>220</mn></mrow><annotation encoding="application/x-tex">\binom{12}{3}=220</annotation></semantics></math> 种组合的机会均等。由期望的线性性质，</p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝔼</mi><mo stretchy="false" form="prefix">[</mo><mi>T</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mn>20</mn><mo>⋅</mo><mfrac><mn>24</mn><mn>220</mn></mfrac><mo>=</mo><mfrac><mn>24</mn><mn>11</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\mathbb E[T]=20\cdot\frac{24}{220}=\frac{24}{11}.</annotation></semantics></math></span></p>
+<p>C 的五个邻点围成一个五边形。在另一张图中，对每个含 C 的大、小三和弦，将另外两个音连起来。这六对音恰好围成一个六边形。</p>
+<figure>
+<div class="plot"><img src="./links.svg" alt="图 3　左图为骰子上 C 的五个邻点。右图为能与 C 构成大、小三和弦的六对音。"></div>
+<figcaption aria-hidden="true"><span class="fig">图 3</span> 左图为骰子上 C 的五个邻点。右图为能与 C 构成大、小三和弦的六对音。</figcaption>
+</figure>
+<p>若 C 周围五个面都是三和弦面，五个互不相同的邻点就要在右图中连成一个五元环。这不可能。因此 C 周围至多有四个三和弦面。移调后，这个结论适用于每个顶点。每个面有三个顶点，故</p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>ℓ</mi><mo stretchy="false" form="postfix">)</mo><mo>≤</mo><mn>12</mn><mo>⋅</mo><mn>4</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>ℓ</mi><mo stretchy="false" form="postfix">)</mo><mo>≤</mo><mn>16</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">3T(\ell)\leq 12\cdot4,\qquad T(\ell)\leq16.</annotation></semantics></math></span></p>
+<h3 id="枚举">枚举</h3>
+<p>一个顶点的像有 12 种选择，一个邻点的像有 5 种，方向有 2 种。这三项唯一确定一个对称变换。所有标号互异，只有恒等变换保持标号不变。将旋转和镜映视为等价后，排法数为</p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>12</mn><mi>!</mi></mrow><mn>120</mn></mfrac><mo>=</mo><mn>3</mn><mo>,</mo><mn>991</mn><mo>,</mo><mn>680</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">\frac{12!}{120}=3{,}991{,}680.</annotation></semantics></math></span></p>
+<p>枚举时把 C 固定在北极。北极的五个邻点中，标号最小的排第一，再选定方向，使第二个标号小于最后一个。这样每种排法只计一次。</p>
+<p>三项评分在整体移调下都不变。220 个三音集合按移调等价可分为 19 类，每项指标只需预先计算这 19 个分数。</p>
+<figure>
+<div class="plot"><img src="./counts.svg" alt="图 4　按三和弦面数统计排法。横轴为对数刻度。"></div>
+<figcaption aria-hidden="true"><span class="fig">图 4</span> 按三和弦面数统计排法。横轴为对数刻度。</figcaption>
+</figure>
+<p>穷举得到的最大值为 <strong>12 个面</strong>，对应概率为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">3/5</annotation></semantics></math>。恰有十二种排法达到最大值，每种各有六个大三和弦和六个小三和弦。</p>
+<h3 id="两类最优排法">两类最优排法</h3>
+<p>把整体移调视为等价，十二种最优排法分成两类，每类六种。从北极俯视，沿同一方向读上、下两环。下环第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 个顶点的经度在上环第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>i</mi><annotation encoding="application/x-tex">i</annotation></semantics></math> 个和第 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">i+1</annotation></semantics></math> 个之间，下标循环。</p>
+<div class="wide"><table>
+<thead>
+<tr>
+<th style="text-align: left;">排法</th>
+<th style="text-align: left;">北极</th>
+<th style="text-align: left;">上环</th>
+<th style="text-align: left;">下环</th>
+<th style="text-align: left;">南极</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><a href="./demo.html?zh#trees">两棵树</a></td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">E♭ G E F A♭</td>
+<td style="text-align: left;">B♭ D♭ A D B</td>
+<td style="text-align: left;">F♯</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="./demo.html?zh#cycle">一个环</a></td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">E♭ G E F A♭</td>
+<td style="text-align: left;">D B B♭ D♭ A</td>
+<td style="text-align: left;">F♯</td>
+</tr>
+</tbody>
+</table></div>
+<p>两种排法只差下环五个音的位置。将共棱的三和弦面相连，第一种排法得到两棵树，各有六个和弦。第二种得到一个含十二个和弦的环。</p>
+<figure>
+<div class="plot"><img src="./islands.svg" alt="图 5　三和弦面的邻接关系。P、R、L 分别表示同主音变换、关系大小调变换和导音交换。"></div>
+<figcaption aria-hidden="true"><span class="fig">图 5</span> 三和弦面的邻接关系。P、R、L 分别表示同主音变换、关系大小调变换和导音交换。</figcaption>
+</figure>
+<h3 id="各指标的最优解">各指标的最优解</h3>
+<div class="wide"><table>
+<thead>
+<tr>
+<th style="text-align: left;">目标（各面得分之和）</th>
+<th style="text-align: right;">最优值</th>
+<th style="text-align: right;">并列排法数</th>
+<th style="text-align: left;">例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">大、小三和弦数 ↑</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: left;">两棵树、一个环</td>
+</tr>
+<tr>
+<td style="text-align: left;">Huron 权重 ↑</td>
+<td style="text-align: right;">34.536</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">第 6 组</td>
+</tr>
+<tr>
+<td style="text-align: left;">谐波性 ↑</td>
+<td style="text-align: right;">19.567</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">第 6 组</td>
+</tr>
+</tbody>
+</table></div>
+<p>谐波性先逐面保留九位小数再求和，表中总分显示到小数点后三位。</p>
+<p>Huron 的总分可以直接从三十条棱算出。每条棱恰好属于两个面，所以</p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>H</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>ℓ</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><munder><mo>∑</mo><mrow><mo stretchy="false" form="prefix">{</mo><mi>u</mi><mo>,</mo><mi>v</mi><mo stretchy="false" form="postfix">}</mo><mo>∈</mo><mi>E</mi></mrow></munder><msub><mi>w</mi><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mi>ℓ</mi><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mi>ℓ</mi><mo stretchy="false" form="prefix">(</mo><mi>v</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo></mrow></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">S_H(\ell)=2\sum_{\{u,v\}\in E}w_{d(\ell(u),\ell(v))}.</annotation></semantics></math></span></p>
+<p><a href="./demo.html?zh#row6">第 6 组</a> 中有一种排法见于文献 <a href="#ref2">[2，图 26]</a>。它的音程类计数依次为 <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>12</mn><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,6,6,6,12,0)</annotation></semantics></math>。它同时取得最高的 Huron 总分和谐波性总分，但只有六个三和弦面。</p>
+<h3 id="帕累托前沿">帕累托前沿</h3>
+<p>在 3,991,680 种排法中，100 种为帕累托最优解。合并整体移调后有 12 类，共六组不同的得分。</p>
+<figure>
+<div class="plot"><img src="./pareto.svg" alt="图 6　每行代表一组得分。各列中点越靠右，得分越高。末列为排法数。"></div>
+<figcaption aria-hidden="true"><span class="fig">图 6</span> 每行代表一组得分。各列中点越靠右，得分越高。末列为排法数。</figcaption>
+</figure>
+<p><a href="./demo.html?zh#trees">两棵树</a>和<a href="./demo.html?zh#cycle">环</a>都有十二个三和弦面。两棵树的 Huron 总分较高（30.372 对 24.868），环的谐波性总分较高（18.320 对 17.830）。两种排法都在前沿上。</p>
+<div class="dice">
+<div>
+第 1 组 · 12 个三和弦面<iframe loading="lazy" title="第 1 组 · 12 个三和弦面" src="./demo.html?row=1&amp;zh"></iframe>
+</div>
+<div>
+第 2 组 · 12 个三和弦面<iframe loading="lazy" title="第 2 组 · 12 个三和弦面" src="./demo.html?row=2&amp;zh"></iframe>
+</div>
+<div>
+第 3 组 · 11 个三和弦面<iframe loading="lazy" title="第 3 组 · 11 个三和弦面" src="./demo.html?row=3&amp;zh"></iframe>
+</div>
+<div>
+第 4 组 · 10 个三和弦面<iframe loading="lazy" title="第 4 组 · 10 个三和弦面" src="./demo.html?row=4&amp;zh"></iframe>
+</div>
+<div>
+第 5 组 · 8 个三和弦面<iframe loading="lazy" title="第 5 组 · 8 个三和弦面" src="./demo.html?row=5&amp;zh"></iframe>
+</div>
+<div>
+第 6 组 · 6 个三和弦面<iframe loading="lazy" title="第 6 组 · 6 个三和弦面" src="./demo.html?row=6&amp;zh"></iframe>
+</div>
+</div>
+<p>按这三项指标衡量，这六颗骰子在理论上都应当比较动听。</p>
+<hr>
+<h2 id="参考文献">参考文献</h2>
+<ol type="1">
+<li><span id="ref1"></span>Richard Cohn (1997). <a href="https://doi.org/10.2307/843761">Neo-Riemannian Operations, Parsimonious Trichords, and Their “Tonnetz” Representations</a>. <em>Journal of Music Theory</em> <strong>41</strong> (1), 1–66.</li>
+<li><span id="ref2"></span>Yusuke Imai, Sid C. Dellby and Nobuaki Tanaka (2022). <a href="https://arxiv.org/abs/2103.10272v4">General Theory of Music by Icosahedron 1</a>. arXiv:2103.10272, §4.1, especially <a href="https://arxiv.org/pdf/2103.10272#page=23">Fig. 26</a>.</li>
+<li><span id="ref3"></span>Yusuke Imai (2022). <a href="https://arxiv.org/abs/2108.10294v3">General Theory of Music by Icosahedron 2</a>. arXiv:2108.10294.</li>
+<li><span id="ref4"></span>Yusuke Imai (2025). <a href="https://arxiv.org/abs/2509.21428">Golden Tonnetz</a>. arXiv:2509.21428.</li>
+<li><span id="ref5"></span>Mikhail I. Kornev (2025). <a href="https://mus.academy/en/articles/the-technique-of-musical-icosahedra">The Technique of Musical Icosahedra</a>. <em>Muzykal’naya akademiya</em> <strong>3</strong>, 64–83. In Russian, with an English abstract.</li>
+<li><span id="ref6"></span>David Huron (1994). <a href="https://doi.org/10.2307/40285624">Interval-Class Content in Equally Tempered Pitch-Class Sets: Common Scales Exhibit Optimum Tonal Consonance</a>. <em>Music Perception</em> <strong>11</strong> (3), 289–305. <a href="https://rdrr.io/github/pmcharrison/incon/src/R/model-huron-1994.R">Numerical weights in the incon package</a>.</li>
+<li><span id="ref7"></span>Peter M. C. Harrison and Marcus T. Pearce (2020). <a href="https://doi.org/10.1037/rev0000169">Simultaneous consonance in music perception and composition</a>. <em>Psychological Review</em> <strong>127</strong> (2), 216–244. See also the <a href="https://rdrr.io/github/pmcharrison/incon/man/pc_harmonicity.html">pitch-class harmonicity documentation</a>.</li>
+<li><span id="ref8"></span>Alea Kybos’ Dice Collection. <a href="https://www.aleakybos.ch/Configurations.htm">Configurations</a>, entry <code>d20_4</code>, Chessex. Accessed 14 December 2026.</li>
+</ol>
+
+</div>
+
+</article>
+<script>const die=document.querySelector("#instrument iframe");addEventListener("message",e=>{if(e.source===die?.contentWindow && Number.isInteger(e.data?.figureHeight))die.style.height=Math.min(1100,Math.max(230,e.data.figureHeight))+"px"})</script>
+
+
+    </div>
+
+    <!-- Footer -->
+
+
+
+  <footer class="sticky-bottom mt-5" role="contentinfo">
+
+
+    <div class="container">
+
+  &copy; Copyright 2026
+  Langchu
+
+  Huang. <a href="https://github.com/alshedivat/al-folio">al-folio</a>
+
+
+
+    </div>
+  </footer>
+
+
+
+    <!-- JavaScripts -->
+    <script defer src="/assets/js/nav-toggle.js"></script>
+
+  </body>
+</html>

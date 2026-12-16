@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 414" font-family="Georgia,serif" fill="#000000" text-anchor="middle"><title>Distribution of triadic face counts</title><rect width="800" height="414" fill="#ffffff"/>
+<text x="50" y="29.94" font-size="18" fill="#000000">Triads</text>
+<text x="722" y="29.94" font-size="18" fill="#000000">Labelings</text>
+<line x1="110" y1="43" x2="110" y2="395" stroke="#d7d7d7" stroke-width="1"/>
+<text x="110" y="29.28" font-size="16" fill="#000000">1</text>
+<line x1="194" y1="43" x2="194" y2="395" stroke="#d7d7d7" stroke-width="1"/>
+<text x="194" y="29.28" font-size="16" fill="#000000">10</text>
+<line x1="278" y1="43" x2="278" y2="395" stroke="#d7d7d7" stroke-width="1"/>
+<text x="278" y="29.28" font-size="16" fill="#000000">100</text>
+<line x1="362" y1="43" x2="362" y2="395" stroke="#d7d7d7" stroke-width="1"/>
+<text x="362" y="29.28" font-size="16" fill="#000000">1k</text>
+<line x1="446" y1="43" x2="446" y2="395" stroke="#d7d7d7" stroke-width="1"/>
+<text x="446" y="29.28" font-size="16" fill="#000000">10k</text>
+<line x1="530" y1="43" x2="530" y2="395" stroke="#d7d7d7" stroke-width="1"/>
+<text x="530" y="29.28" font-size="16" fill="#000000">100k</text>
+<line x1="614" y1="43" x2="614" y2="395" stroke="#d7d7d7" stroke-width="1"/>
+<text x="614" y="29.28" font-size="16" fill="#000000">1M</text>
+<text x="50" y="60.61" font-size="17" fill="#000000">0</text>
+<text x="722" y="60.61" font-size="17" fill="#000000">435,786</text>
+<line x1="110" y1="55.0" x2="583.6989550202542" y2="55.0" stroke="#000000" stroke-width="2"/>
+<circle cx="583.6989550202542" cy="55.0" r="5" fill="#000000"/>
+<text x="50" y="87.81" font-size="17" fill="#000000">1</text>
+<text x="722" y="87.81" font-size="17" fill="#000000">957,792</text>
+<line x1="110" y1="82.2" x2="612.4267812416626" y2="82.2" stroke="#000000" stroke-width="2"/>
+<circle cx="612.4267812416626" cy="82.2" r="5" fill="#000000"/>
+<text x="50" y="115.01" font-size="17" fill="#000000">2</text>
+<text x="722" y="115.01" font-size="17" fill="#000000">1,110,792</text>
+<line x1="110" y1="109.4" x2="617.8331504347559" y2="109.4" stroke="#000000" stroke-width="2"/>
+<circle cx="617.8331504347559" cy="109.4" r="5" fill="#000000"/>
+<text x="50" y="142.21" font-size="17" fill="#000000">3</text>
+<text x="722" y="142.21" font-size="17" fill="#000000">803,640</text>
+<line x1="110" y1="136.6" x2="606.0251697786396" y2="136.6" stroke="#000000" stroke-width="2"/>
+<circle cx="606.0251697786396" cy="136.6" r="5" fill="#000000"/>
+<text x="50" y="169.41000000000003" font-size="17" fill="#000000">4</text>
+<text x="722" y="169.41000000000003" font-size="17" fill="#000000">422,760</text>
+<line x1="110" y1="163.8" x2="582.5918866952248" y2="163.8" stroke="#000000" stroke-width="2"/>
+<circle cx="582.5918866952248" cy="163.8" r="5" fill="#000000"/>
+<text x="50" y="196.61" font-size="17" fill="#000000">5</text>
+<text x="722" y="196.61" font-size="17" fill="#000000">173,280</text>
+<line x1="110" y1="191.0" x2="550.0548688996246" y2="191.0" stroke="#000000" stroke-width="2"/>
+<circle cx="550.0548688996246" cy="191.0" r="5" fill="#000000"/>
+<text x="50" y="223.81" font-size="17" fill="#000000">6</text>
+<text x="722" y="223.81" font-size="17" fill="#000000">61,608</text>
+<line x1="110" y1="218.2" x2="512.3295172721762" y2="218.2" stroke="#000000" stroke-width="2"/>
+<circle cx="512.3295172721762" cy="218.2" r="5" fill="#000000"/>
+<text x="50" y="251.01000000000002" font-size="17" fill="#000000">7</text>
+<text x="722" y="251.01000000000002" font-size="17" fill="#000000">18,480</text>
+<line x1="110" y1="245.4" x2="468.4029652182634" y2="245.4" stroke="#000000" stroke-width="2"/>
+<circle cx="468.4029652182634" cy="245.4" r="5" fill="#000000"/>
+<text x="50" y="278.21000000000004" font-size="17" fill="#000000">8</text>
+<text x="722" y="278.21000000000004" font-size="17" fill="#000000">5,874</text>
+<line x1="110" y1="272.6" x2="426.5904511436897" y2="272.6" stroke="#000000" stroke-width="2"/>
+<circle cx="426.5904511436897" cy="272.6" r="5" fill="#000000"/>
+<text x="50" y="305.40999999999997" font-size="17" fill="#000000">9</text>
+<text x="722" y="305.40999999999997" font-size="17" fill="#000000">1,344</text>
+<line x1="110" y1="299.79999999999995" x2="372.78553857229576" y2="299.79999999999995" stroke="#000000" stroke-width="2"/>
+<circle cx="372.78553857229576" cy="299.79999999999995" r="5" fill="#000000"/>
+<text x="50" y="332.61" font-size="17" fill="#000000">10</text>
+<text x="722" y="332.61" font-size="17" fill="#000000">288</text>
+<line x1="110" y1="327.0" x2="316.58896897177544" y2="327.0" stroke="#000000" stroke-width="2"/>
+<circle cx="316.58896897177544" cy="327.0" r="5" fill="#000000"/>
+<text x="50" y="359.81" font-size="17" fill="#000000">11</text>
+<text x="722" y="359.81" font-size="17" fill="#000000">24</text>
+<line x1="110" y1="354.2" x2="225.93774430377488" y2="354.2" stroke="#000000" stroke-width="2"/>
+<circle cx="225.93774430377488" cy="354.2" r="5" fill="#000000"/>
+<text x="50" y="387.01" font-size="17" fill="#000000">12</text>
+<text x="722" y="387.01" font-size="17" fill="#000000">12</text>
+<line x1="110" y1="381.4" x2="200.6512246680005" y2="381.4" stroke="#000000" stroke-width="2"/>
+<circle cx="200.6512246680005" cy="381.4" r="7" fill="#000000"/>
+</svg>

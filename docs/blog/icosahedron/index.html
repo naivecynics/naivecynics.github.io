@@ -1,0 +1,374 @@
+<!doctype html><html lang="en">
+  <!-- Head -->
+  <head>
+
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Triads on an Icosahedron | Langchu Huang</title>
+<script src="/assets/js/profile-theme.js"></script>
+<link rel="stylesheet" href="/assets/css/tailwind.css">
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="stylesheet" href="/assets/css/profile.css?v=12">
+
+  </head>
+
+  <!-- Body -->
+  <body class="fixed-top-nav sticky-bottom-footer">
+    <!-- Header -->
+    <header>
+  <!-- Nav Bar -->
+  <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation">
+    <div class="container">
+      <a class="navbar-brand" href="/" aria-label="Home" title="Home">
+        <span aria-hidden="true">&#127932;</span>
+
+          <span class="navbar-site-name"><strong class="site-given-name">Langchu</strong> Huang
+</span>
+
+      </a>
+      <!-- Navbar Toggle -->
+      <button
+        class="navbar-toggler collapsed navbar-toggler-main"
+        type="button"
+        data-nav-toggle="navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar top-bar"></span>
+        <span class="icon-bar middle-bar"></span>
+        <span class="icon-bar bottom-bar"></span>
+      </button>
+
+      <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav">
+        <ul class="navbar-nav navbar-menu-list flex-nowrap">
+
+
+          <!-- About -->
+          <li class="nav-item ">
+            <a class="nav-link" href="/">about
+
+            </a>
+          </li>
+
+          <!-- Other pages -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/publications/">publications
+
+                  </a>
+                </li>
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/projects/">projects
+
+                  </a>
+                </li>
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/repositories/">repositories
+
+                  </a>
+                </li>
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/music/">music
+
+                  </a>
+                </li>
+
+
+
+
+
+
+                <li class="nav-item ">
+                  <a class="nav-link" href="/cv-json/">cv
+
+                  </a>
+                </li>
+
+
+
+
+
+
+                <li class="nav-item active">
+                  <a class="nav-link" href="/blog/">blog
+
+                      <span class="sr-only">(current)</span>
+
+                  </a>
+                </li>
+
+
+
+
+
+            <!-- Toogle theme mode -->
+            <li class="toggle-container">
+              <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme">
+                <i class="profile-theme-icon" aria-hidden="true"></i>
+              </button>
+            </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+</header>
+
+
+    <!-- Content -->
+    <div class="container mt-5" role="main">
+
+        <link rel="stylesheet" href="./article.css">
+<article class="post icosahedron" lang="en">
+
+<header class="post-header"><h1 class="post-title" id="triads-on-an-icosahedron">Triads on an Icosahedron</h1>
+<p class="post-meta">Langchu Huang · <time datetime="2026-12-14">14 December 2026</time> · <a href="./zh.html" lang="zh">中文</a></p></header>
+<hr>
+<div class="post-content">
+<p>While designing the sound of a d20 for a Dungeons &amp; Dragons video game, I noticed a small coincidence. A twenty-sided die has twelve vertices, just enough for the twelve pitch classes of equal temperament. I assigned a pitch class to each vertex, so each face represents a three-note chord.</p>
+<figure id="instrument">
+<iframe title="An icosahedron with playable triangular faces" src="./demo.html" width="100%" height="370">
+</iframe>
+<noscript>
+The interactive instrument requires JavaScript. Two optimal labelings appear below.
+</noscript>
+<figcaption><span class="fig">Figure 1.</span> A d20 with a note at each vertex. Face numbering follows Chessex <a href="#ref8">[8]</a>.</figcaption>
+</figure>
+<p>I tried a few different arrangements of the pitch classes to make the die sound a little more musical. Comparing them led to an optimization problem.</p>
+<h2 id="the-model">The model</h2>
+<p>Arranging pitches on a triangular lattice has a long history. In the familiar planar <em>Tonnetz</em>, the six triangles around a pitch give the three major and three minor triads containing it <a href="#ref1">[1]</a>. On the die, only five faces meet at each vertex.</p>
+<figure>
+<iframe title="Planar Tonnetz" src="./demo.html?tonnetz" height="322" loading="lazy" style="height:322px"></iframe>
+<figcaption><span class="fig">Figure 2.</span> The planar <em>Tonnetz</em>.</figcaption>
+</figure>
+<p>Imai, Dellby and Tanaka studied scales and chords on the icosahedron <a href="#ref2">[2]</a>. Imai continued this work in <a href="#ref3">[3]</a>. Related work includes Imai’s <em>Golden Tonnetz</em> <a href="#ref4">[4]</a> and Kornev’s study of harmonic progressions <a href="#ref5">[5]</a>.</p>
+<p>Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>,</mo><mi>E</mi><mo>,</mo><mi>F</mi></mrow><annotation encoding="application/x-tex">V,E,F</annotation></semantics></math> be the vertices, edges and faces of the icosahedron. A labeling is a bijection <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ℓ</mi><mo>:</mo><mi>V</mi><mo>→</mo><msub><mi>ℤ</mi><mn>12</mn></msub></mrow><annotation encoding="application/x-tex">\ell:V\to\mathbb Z_{12}</annotation></semantics></math>, with C as 0 and arithmetic modulo 12. Each face gives an unordered set of pitch classes</p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>C</mi><mi>ℓ</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>f</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>ℓ</mi><mo stretchy="false" form="prefix">(</mo><mi>v</mi><mo stretchy="false" form="postfix">)</mo><mo>:</mo><mi>v</mi><mo>∈</mo><mi>f</mi><mo stretchy="false" form="postfix">}</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">C_\ell(f)=\{\ell(v):v\in f\}.</annotation></semantics></math></span></p>
+<p>For example, face 20 in the player has the label set <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">{</mo><mn>0</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>7</mn><mo stretchy="false" form="postfix">}</mo></mrow><annotation encoding="application/x-tex">\{0,4,7\}</annotation></semantics></math>, or C, E and G. We disregard octaves and the order of the notes.</p>
+<h2 id="the-optimization-problem">The optimization problem</h2>
+<p>Each labeling gives twenty chords. Since every face of a fair die is equally likely to turn up, a natural criterion for comparing labelings is the mean consonance of their chords.</p>
+<p>Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo stretchy="false" form="prefix">(</mo><mi>C</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">s(C)</annotation></semantics></math> denote the consonance score of a chord <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>. Maximizing the expected score of a roll is equivalent to maximizing the sum over all twenty faces,</p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>s</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>ℓ</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><munder><mo>∑</mo><mrow><mi>f</mi><mo>∈</mo><mi>F</mi></mrow></munder><mi>s</mi><mo stretchy="false" form="prefix">(</mo><msub><mi>C</mi><mi>ℓ</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>f</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">S_s(\ell)=\sum_{f\in F}s(C_\ell(f)).</annotation></semantics></math></span></p>
+<p>Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>ℒ</mi><annotation encoding="application/x-tex">\mathcal L</annotation></semantics></math> be the set of bijections from <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>V</mi><annotation encoding="application/x-tex">V</annotation></semantics></math> to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>ℤ</mi><mn>12</mn></msub><annotation encoding="application/x-tex">\mathbb Z_{12}</annotation></semantics></math>. For a given score <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>s</mi><annotation encoding="application/x-tex">s</annotation></semantics></math>, an optimal labeling satisfies</p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>ℓ</mi><mi>s</mi><mo>*</mo></msubsup><mo>∈</mo><mi>arg</mi><mo>&#8289;</mo><munder><mi>max</mi><mo>&#8289;</mo><mrow><mi>ℓ</mi><mo>∈</mo><mi>ℒ</mi></mrow></munder><msub><mi>S</mi><mi>s</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>ℓ</mi><mo stretchy="false" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">\ell_s^*\in\arg\max_{\ell\in\mathcal L} S_s(\ell).</annotation></semantics></math></span></p>
+<p>The optimal labeling depends on the choice of score. The first two measures estimate consonance from intervals and harmonic structure, respectively. The third gives the probability of rolling a major or minor triad. All three are independent of the playback timbre.</p>
+<p><strong>Interval classes.</strong> For <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo>,</mo><mi>b</mi></mrow><annotation encoding="application/x-tex">a,b</annotation></semantics></math> in the range 0 to 11, let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>min</mi><mo>&#8289;</mo><mo stretchy="false" form="prefix">(</mo><mo stretchy="false" form="prefix">|</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo stretchy="false" form="prefix">|</mo><mo>,</mo><mn>12</mn><mo>−</mo><mo stretchy="false" form="prefix">|</mo><mi>a</mi><mo>−</mo><mi>b</mi><mo stretchy="false" form="prefix">|</mo><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">d(a,b)=\min(|a-b|,12-|a-b|)</annotation></semantics></math>. Add the weights of the three pairs in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>. Huron’s weights for interval classes 1 through 6 are <a href="#ref6">[6]</a></p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mi>−</mi><mn>1.428</mn><mo>,</mo><mi>−</mi><mn>0.582</mn><mo>,</mo><mn>0.594</mn><mo>,</mo><mn>0.386</mn><mo>,</mo><mn>1.240</mn><mo>,</mo><mi>−</mi><mn>0.453</mn><mo stretchy="false" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">(-1.428,-0.582,0.594,0.386,1.240,-0.453).</annotation></semantics></math></span></p>
+<p>For C major the interval classes are 4, 5 and 3, so the score is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.386</mn><mo>+</mo><mn>1.240</mn><mo>+</mo><mn>0.594</mn><mo>=</mo><mn>2.220</mn></mrow><annotation encoding="application/x-tex">0.386+1.240+0.594=2.220</annotation></semantics></math>.</p>
+<p><strong>Harmonicity.</strong> I adapted the pitch-class model of Harrison and Pearce <a href="#ref7">[7]</a>. I folded the first twelve harmonics of a note into one octave, weighted them by <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>n</mi><mrow><mi>−</mi><mn>0.75</mn></mrow></msup><annotation encoding="application/x-tex">n^{-0.75}</annotation></semantics></math> and smoothed the resulting spectrum with a Gaussian kernel of standard deviation 6.83 cents. Summing three copies of this template, shifted to the pitch classes in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>C</mi><annotation encoding="application/x-tex">C</annotation></semantics></math>, gives the chord spectrum.</p>
+<p>I computed the circular cross-correlation of the template and the chord spectrum at one-cent intervals around the octave and normalized the 1,200 values to a distribution <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>q</mi><annotation encoding="application/x-tex">q</annotation></semantics></math>. The score is the Kullback–Leibler divergence from the uniform distribution, in bits,</p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>s</mi><mo stretchy="false" form="prefix">(</mo><mi>C</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><munder><mo>∑</mo><mi>j</mi></munder><msub><mi>q</mi><mi>j</mi></msub><msub><mi>log</mi><mo>&#8289;</mo><mn>2</mn></msub><mo stretchy="false" form="prefix">(</mo><mn>1200</mn><msub><mi>q</mi><mi>j</mi></msub><mo stretchy="false" form="postfix">)</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">s(C)=\sum_j q_j\log_2(1200q_j).</annotation></semantics></math></span></p>
+<p><strong>Triad membership.</strong> A third criterion, specific to this experiment, counts faces that form major or minor triads. There are twelve major and twelve minor triads. Writing <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math> for the root, their pitch-class sets form the family</p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝒯</mi><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mo stretchy="false" form="prefix">{</mo><mi>r</mi><mo>,</mo><mi>r</mi><mo>+</mo><mi>t</mi><mo>,</mo><mi>r</mi><mo>+</mo><mn>7</mn><mo stretchy="false" form="postfix">}</mo><mo>:</mo><mi>r</mi><mo>∈</mo><msub><mi>ℤ</mi><mn>12</mn></msub><mo>,</mo><mspace width="0.222em"></mspace><mi>t</mi><mo>∈</mo><mo stretchy="false" form="prefix">{</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo stretchy="false" form="postfix">}</mo><mo stretchy="false" form="postfix">}</mo><mi>.</mi></mrow><annotation encoding="application/x-tex">\mathcal T=\{\{r,r+t,r+7\}:r\in\mathbb Z_{12},\ t\in\{3,4\}\}.</annotation></semantics></math></span></p>
+<p>A chord scores 1 if it belongs to <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>𝒯</mi><annotation encoding="application/x-tex">\mathcal T</annotation></semantics></math> and 0 otherwise. The total <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>ℓ</mi><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">T(\ell)</annotation></semantics></math> counts the triadic faces of the die.</p>
+<p>For a joint comparison, one labeling dominates another if it scores at least as well on all three measures and strictly better on at least one. The undominated labelings form the Pareto set.</p>
+<h2 id="analysis">Analysis</h2>
+<h3 id="a-baseline-and-a-bound">A baseline and a bound</h3>
+<p>Under a uniformly random labeling, each face is equally likely to receive any of the <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mfrac linethickness="0"><mn>12</mn><mn>3</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>220</mn></mrow><annotation encoding="application/x-tex">\binom{12}{3}=220</annotation></semantics></math> triples. By linearity of expectation,</p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>𝔼</mi><mo stretchy="false" form="prefix">[</mo><mi>T</mi><mo stretchy="false" form="postfix">]</mo><mo>=</mo><mn>20</mn><mo>⋅</mo><mfrac><mn>24</mn><mn>220</mn></mfrac><mo>=</mo><mfrac><mn>24</mn><mn>11</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\mathbb E[T]=20\cdot\frac{24}{220}=\frac{24}{11}.</annotation></semantics></math></span></p>
+<p>The five neighbors of C form a pentagon. For comparison, take each major or minor triad containing C and join its other two notes. These six pairs form a hexagon.</p>
+<figure>
+<div class="plot"><img src="./links.svg" alt="Figure 3. The neighbors of C on the die (left) and all pairs that complete a triad with C (right)."></div>
+<figcaption aria-hidden="true"><span class="fig">Figure 3.</span> The neighbors of C on the die (left) and all pairs that complete a triad with C (right).</figcaption>
+</figure>
+<p>If all five faces at C were triadic, their five distinct neighboring labels would form a five-cycle in the hexagon. No such cycle exists. Thus at most four triadic faces meet at C. The same holds at every vertex by transposition. Counting each face at its three vertices gives</p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>ℓ</mi><mo stretchy="false" form="postfix">)</mo><mo>≤</mo><mn>12</mn><mo>⋅</mo><mn>4</mn><mo>,</mo><mspace width="2.0em"></mspace><mi>T</mi><mo stretchy="false" form="prefix">(</mo><mi>ℓ</mi><mo stretchy="false" form="postfix">)</mo><mo>≤</mo><mn>16</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">3T(\ell)\leq 12\cdot4,\qquad T(\ell)\leq16.</annotation></semantics></math></span></p>
+<h3 id="counting-labelings">Counting labelings</h3>
+<p>The icosahedron has <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mo>⋅</mo><mn>5</mn><mo>⋅</mo><mn>2</mn><mo>=</mo><mn>120</mn></mrow><annotation encoding="application/x-tex">12\cdot5\cdot2=120</annotation></semantics></math> symmetries, determined by the image of one vertex, the image of a neighbor and the orientation. Since the labels are distinct, only the identity fixes a labeling. Counting rotations and reflections as equivalent leaves</p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>12</mn><mi>!</mi></mrow><mn>120</mn></mfrac><mo>=</mo><mn>3</mn><mo>,</mo><mn>991</mn><mo>,</mo><mn>680</mn><mi>.</mi></mrow><annotation encoding="application/x-tex">\frac{12!}{120}=3{,}991{,}680.</annotation></semantics></math></span></p>
+<p>To enumerate each orbit once, put C at the north pole. Of its five neighbors, put the smallest label first and choose the direction in which the second label is smaller than the last.</p>
+<p>All three scores are invariant under transposition. The 220 triples therefore require just 19 evaluations per measure, one for each transposition class.</p>
+<figure>
+<div class="plot"><img src="./counts.svg" alt="Figure 4. Labelings by number of triadic faces. The horizontal scale is logarithmic."></div>
+<figcaption aria-hidden="true"><span class="fig">Figure 4.</span> Labelings by number of triadic faces. The horizontal scale is logarithmic.</figcaption>
+</figure>
+<p>The exhaustive search gives a maximum of <strong>12 faces</strong>, hence a probability of <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3</mn><mi>/</mi><mn>5</mn></mrow><annotation encoding="application/x-tex">3/5</annotation></semantics></math>. Exactly twelve labelings attain it, each with six major and six minor triads.</p>
+<h3 id="two-optimal-labelings">Two optimal labelings</h3>
+<p>Up to global transposition the twelve solutions fall into two classes of six. Read both pentagonal rings in the same direction from the north pole. Each lower vertex lies between the corresponding upper vertex and the next one, cyclically.</p>
+<div class="wide"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Labeling</th>
+<th style="text-align: left;">North</th>
+<th style="text-align: left;">Upper ring</th>
+<th style="text-align: left;">Lower ring</th>
+<th style="text-align: left;">South</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><a href="./demo.html#trees">Two trees</a></td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">E♭ G E F A♭</td>
+<td style="text-align: left;">B♭ D♭ A D B</td>
+<td style="text-align: left;">F♯</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="./demo.html#cycle">Cycle</a></td>
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">E♭ G E F A♭</td>
+<td style="text-align: left;">D B B♭ D♭ A</td>
+<td style="text-align: left;">F♯</td>
+</tr>
+</tbody>
+</table></div>
+<p>Only the lower ring differs. Join two triadic faces when they share an edge. The first labeling gives two trees of six chords each, the second a single cycle of twelve.</p>
+<figure>
+<div class="plot"><img src="./islands.svg" alt="Figure 5. Adjacency of triadic faces. P, R and L denote the parallel, relative and leading-tone exchange operations."></div>
+<figcaption aria-hidden="true"><span class="fig">Figure 5.</span> Adjacency of triadic faces. P, R and L denote the parallel, relative and leading-tone exchange operations.</figcaption>
+</figure>
+<h3 id="comparing-the-optima">Comparing the optima</h3>
+<div class="wide"><table>
+<thead>
+<tr>
+<th style="text-align: left;">Objective, summed over faces</th>
+<th style="text-align: right;">Optimum</th>
+<th style="text-align: right;">Ties</th>
+<th style="text-align: left;">Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Major and minor triads ↑</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: left;">Two trees, cycle</td>
+</tr>
+<tr>
+<td style="text-align: left;">Huron weight ↑</td>
+<td style="text-align: right;">34.536</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">Row 6</td>
+</tr>
+<tr>
+<td style="text-align: left;">Harmonicity ↑</td>
+<td style="text-align: right;">19.567</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">Row 6</td>
+</tr>
+</tbody>
+</table></div>
+<p>I rounded harmonicity to nine decimal places per face before summing. The table shows totals to three places.</p>
+<p>Huron’s score can be read off the thirty edges. Each belongs to two faces, so</p>
+<p><span class="equation"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>S</mi><mi>H</mi></msub><mo stretchy="false" form="prefix">(</mo><mi>ℓ</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>2</mn><munder><mo>∑</mo><mrow><mo stretchy="false" form="prefix">{</mo><mi>u</mi><mo>,</mo><mi>v</mi><mo stretchy="false" form="postfix">}</mo><mo>∈</mo><mi>E</mi></mrow></munder><msub><mi>w</mi><mrow><mi>d</mi><mo stretchy="false" form="prefix">(</mo><mi>ℓ</mi><mo stretchy="false" form="prefix">(</mo><mi>u</mi><mo stretchy="false" form="postfix">)</mo><mo>,</mo><mi>ℓ</mi><mo stretchy="false" form="prefix">(</mo><mi>v</mi><mo stretchy="false" form="postfix">)</mo><mo stretchy="false" form="postfix">)</mo></mrow></msub><mi>.</mi></mrow><annotation encoding="application/x-tex">S_H(\ell)=2\sum_{\{u,v\}\in E}w_{d(\ell(u),\ell(v))}.</annotation></semantics></math></span></p>
+<p><a href="./demo.html#row6">One labeling in row 6</a>, illustrated in <a href="#ref2">[2, Fig. 26]</a>, has interval counts <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>12</mn><mo>,</mo><mn>0</mn><mo stretchy="false" form="postfix">)</mo></mrow><annotation encoding="application/x-tex">(0,6,6,6,12,0)</annotation></semantics></math>. It maximizes both the Huron score and harmonicity, although only six faces are triadic.</p>
+<h3 id="the-pareto-frontier">The Pareto frontier</h3>
+<p>Of the 3,991,680 labelings, 100 are Pareto optimal. They fall into 12 transposition classes with six distinct score vectors.</p>
+<figure>
+<div class="plot"><img src="./pareto.svg" alt="Figure 6. Each row represents one score vector. Higher scores lie farther right. The last column counts labelings."></div>
+<figcaption aria-hidden="true"><span class="fig">Figure 6.</span> Each row represents one score vector. Higher scores lie farther right. The last column counts labelings.</figcaption>
+</figure>
+<p>The <a href="./demo.html#trees">two trees</a> and the <a href="./demo.html#cycle">cycle</a> both have twelve triadic faces. The trees have the higher Huron score (30.372 versus 24.868), the cycle the higher harmonicity (18.320 versus 17.830). Both lie on the frontier.</p>
+<div class="dice">
+<div>
+Row 1 · 12 triadic faces<iframe loading="lazy" title="Row 1 · 12 triadic faces" src="./demo.html?row=1"></iframe>
+</div>
+<div>
+Row 2 · 12 triadic faces<iframe loading="lazy" title="Row 2 · 12 triadic faces" src="./demo.html?row=2"></iframe>
+</div>
+<div>
+Row 3 · 11 triadic faces<iframe loading="lazy" title="Row 3 · 11 triadic faces" src="./demo.html?row=3"></iframe>
+</div>
+<div>
+Row 4 · 10 triadic faces<iframe loading="lazy" title="Row 4 · 10 triadic faces" src="./demo.html?row=4"></iframe>
+</div>
+<div>
+Row 5 · 8 triadic faces<iframe loading="lazy" title="Row 5 · 8 triadic faces" src="./demo.html?row=5"></iframe>
+</div>
+<div>
+Row 6 · 6 triadic faces<iframe loading="lazy" title="Row 6 · 6 triadic faces" src="./demo.html?row=6"></iframe>
+</div>
+</div>
+<p>By these three measures, all six dice should, in principle, sound quite pleasing.</p>
+<hr>
+<h2 id="references">References</h2>
+<ol type="1">
+<li><span id="ref1"></span>Richard Cohn (1997). <a href="https://doi.org/10.2307/843761">Neo-Riemannian Operations, Parsimonious Trichords, and Their “Tonnetz” Representations</a>. <em>Journal of Music Theory</em> <strong>41</strong> (1), 1–66.</li>
+<li><span id="ref2"></span>Yusuke Imai, Sid C. Dellby and Nobuaki Tanaka (2022). <a href="https://arxiv.org/abs/2103.10272v4">General Theory of Music by Icosahedron 1</a>. arXiv:2103.10272, §4.1, especially <a href="https://arxiv.org/pdf/2103.10272#page=23">Fig. 26</a>.</li>
+<li><span id="ref3"></span>Yusuke Imai (2022). <a href="https://arxiv.org/abs/2108.10294v3">General Theory of Music by Icosahedron 2</a>. arXiv:2108.10294.</li>
+<li><span id="ref4"></span>Yusuke Imai (2025). <a href="https://arxiv.org/abs/2509.21428">Golden Tonnetz</a>. arXiv:2509.21428.</li>
+<li><span id="ref5"></span>Mikhail I. Kornev (2025). <a href="https://mus.academy/en/articles/the-technique-of-musical-icosahedra">The Technique of Musical Icosahedra</a>. <em>Muzykal’naya akademiya</em> <strong>3</strong>, 64–83. In Russian, with an English abstract.</li>
+<li><span id="ref6"></span>David Huron (1994). <a href="https://doi.org/10.2307/40285624">Interval-Class Content in Equally Tempered Pitch-Class Sets: Common Scales Exhibit Optimum Tonal Consonance</a>. <em>Music Perception</em> <strong>11</strong> (3), 289–305. <a href="https://rdrr.io/github/pmcharrison/incon/src/R/model-huron-1994.R">Numerical weights in the incon package</a>.</li>
+<li><span id="ref7"></span>Peter M. C. Harrison and Marcus T. Pearce (2020). <a href="https://doi.org/10.1037/rev0000169">Simultaneous consonance in music perception and composition</a>. <em>Psychological Review</em> <strong>127</strong> (2), 216–244. See also the <a href="https://rdrr.io/github/pmcharrison/incon/man/pc_harmonicity.html">pitch-class harmonicity documentation</a>.</li>
+<li><span id="ref8"></span>Alea Kybos’ Dice Collection. <a href="https://www.aleakybos.ch/Configurations.htm">Configurations</a>, entry <code>d20_4</code>, Chessex. Accessed 14 December 2026.</li>
+</ol>
+
+</div>
+
+</article>
+<script>const die=document.querySelector("#instrument iframe");addEventListener("message",e=>{if(e.source===die?.contentWindow && Number.isInteger(e.data?.figureHeight))die.style.height=Math.min(1100,Math.max(230,e.data.figureHeight))+"px"})</script>
+
+
+    </div>
+
+    <!-- Footer -->
+
+
+
+  <footer class="sticky-bottom mt-5" role="contentinfo">
+
+
+    <div class="container">
+
+  &copy; Copyright 2026
+  Langchu
+
+  Huang. <a href="https://github.com/alshedivat/al-folio">al-folio</a>
+
+
+
+    </div>
+  </footer>
+
+
+
+    <!-- JavaScripts -->
+    <script defer src="/assets/js/nav-toggle.js"></script>
+
+  </body>
+</html>

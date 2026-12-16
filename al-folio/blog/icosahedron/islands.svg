@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 441" font-family="Georgia,serif" fill="#000000" text-anchor="middle"><title>Two trees and a cycle</title><rect width="800" height="441" fill="#ffffff"/>
+<text x="191" y="31.26" font-size="22" fill="#000000">Two trees</text>
+<line x1="60" y1="75" x2="140" y2="137" stroke="#000000" stroke-width="2"/>
+<circle cx="100.0" cy="106.0" r="15" fill="#ffffff"/>
+<text x="100.0" y="111.61" font-size="17" fill="#000000">P</text>
+<line x1="60" y1="199" x2="140" y2="137" stroke="#000000" stroke-width="2"/>
+<circle cx="100.0" cy="168.0" r="15" fill="#ffffff"/>
+<text x="100.0" y="173.61" font-size="17" fill="#000000">R</text>
+<line x1="140" y1="137" x2="242" y2="137" stroke="#000000" stroke-width="2"/>
+<circle cx="191.0" cy="137.0" r="15" fill="#ffffff"/>
+<text x="191.0" y="142.61" font-size="17" fill="#000000">L</text>
+<line x1="242" y1="137" x2="322" y2="75" stroke="#000000" stroke-width="2"/>
+<circle cx="282.0" cy="106.0" r="15" fill="#ffffff"/>
+<text x="282.0" y="111.61" font-size="17" fill="#000000">R</text>
+<line x1="242" y1="137" x2="322" y2="199" stroke="#000000" stroke-width="2"/>
+<circle cx="282.0" cy="168.0" r="15" fill="#ffffff"/>
+<text x="282.0" y="173.61" font-size="17" fill="#000000">P</text>
+<line x1="60" y1="273" x2="140" y2="335" stroke="#000000" stroke-width="2"/>
+<circle cx="100.0" cy="304.0" r="15" fill="#ffffff"/>
+<text x="100.0" y="309.61" font-size="17" fill="#000000">R</text>
+<line x1="60" y1="397" x2="140" y2="335" stroke="#000000" stroke-width="2"/>
+<circle cx="100.0" cy="366.0" r="15" fill="#ffffff"/>
+<text x="100.0" y="371.61" font-size="17" fill="#000000">P</text>
+<line x1="140" y1="335" x2="242" y2="335" stroke="#000000" stroke-width="2"/>
+<circle cx="191.0" cy="335.0" r="15" fill="#ffffff"/>
+<text x="191.0" y="340.61" font-size="17" fill="#000000">L</text>
+<line x1="242" y1="335" x2="322" y2="273" stroke="#000000" stroke-width="2"/>
+<circle cx="282.0" cy="304.0" r="15" fill="#ffffff"/>
+<text x="282.0" y="309.61" font-size="17" fill="#000000">R</text>
+<line x1="242" y1="335" x2="322" y2="397" stroke="#000000" stroke-width="2"/>
+<circle cx="282.0" cy="366.0" r="15" fill="#ffffff"/>
+<text x="282.0" y="371.61" font-size="17" fill="#000000">P</text>
+<circle cx="60" cy="75" r="23" fill="#000000"/>
+<circle cx="60" cy="75" r="21.5" fill="#000000"/>
+<text x="60" y="80.94" font-size="18" fill="#ffffff">C</text>
+<circle cx="60" cy="199" r="23" fill="#000000"/>
+<circle cx="60" cy="199" r="21.5" fill="#000000"/>
+<text x="60" y="204.94" font-size="18" fill="#ffffff">E♭</text>
+<circle cx="140" cy="137" r="23" fill="#000000"/>
+<circle cx="140" cy="137" r="21.5" fill="#ffffff"/>
+<text x="140" y="142.94" font-size="18" fill="#000000">Cm</text>
+<circle cx="242" cy="137" r="23" fill="#000000"/>
+<circle cx="242" cy="137" r="21.5" fill="#000000"/>
+<text x="242" y="142.94" font-size="18" fill="#ffffff">A♭</text>
+<circle cx="322" cy="75" r="23" fill="#000000"/>
+<circle cx="322" cy="75" r="21.5" fill="#ffffff"/>
+<text x="322" y="80.94" font-size="18" fill="#000000">Fm</text>
+<circle cx="322" cy="199" r="23" fill="#000000"/>
+<circle cx="322" cy="199" r="21.5" fill="#ffffff"/>
+<text x="322" y="203.62" font-size="14" fill="#000000">A♭m</text>
+<circle cx="60" cy="273" r="23" fill="#000000"/>
+<circle cx="60" cy="273" r="21.5" fill="#000000"/>
+<text x="60" y="278.94" font-size="18" fill="#ffffff">A</text>
+<circle cx="60" cy="397" r="23" fill="#000000"/>
+<circle cx="60" cy="397" r="21.5" fill="#000000"/>
+<text x="60" y="402.94" font-size="18" fill="#ffffff">F♯</text>
+<circle cx="140" cy="335" r="23" fill="#000000"/>
+<circle cx="140" cy="335" r="21.5" fill="#ffffff"/>
+<text x="140" y="339.62" font-size="14" fill="#000000">F♯m</text>
+<circle cx="242" cy="335" r="23" fill="#000000"/>
+<circle cx="242" cy="335" r="21.5" fill="#000000"/>
+<text x="242" y="340.94" font-size="18" fill="#ffffff">D</text>
+<circle cx="322" cy="273" r="23" fill="#000000"/>
+<circle cx="322" cy="273" r="21.5" fill="#ffffff"/>
+<text x="322" y="278.94" font-size="18" fill="#000000">Bm</text>
+<circle cx="322" cy="397" r="23" fill="#000000"/>
+<circle cx="322" cy="397" r="21.5" fill="#ffffff"/>
+<text x="322" y="402.94" font-size="18" fill="#000000">Dm</text>
+<text x="592" y="31.26" font-size="22" fill="#000000">Cycle</text>
+<line x1="592.0" y1="61.0" x2="679.5" y2="84.45" stroke="#000000" stroke-width="2"/>
+<circle cx="635.75" cy="72.725" r="15" fill="#ffffff"/>
+<text x="635.75" y="78.335" font-size="17" fill="#000000">L</text>
+<line x1="592.0" y1="61.0" x2="504.5" y2="84.45" stroke="#000000" stroke-width="2"/>
+<circle cx="548.25" cy="72.725" r="15" fill="#ffffff"/>
+<text x="548.25" y="78.335" font-size="17" fill="#000000">P</text>
+<line x1="679.5" y1="84.45" x2="743.55" y2="148.5" stroke="#000000" stroke-width="2"/>
+<circle cx="711.525" cy="116.475" r="15" fill="#ffffff"/>
+<text x="711.525" y="122.085" font-size="17" fill="#000000">R</text>
+<line x1="743.55" y1="148.5" x2="767.0" y2="236.0" stroke="#000000" stroke-width="2"/>
+<circle cx="755.275" cy="192.25" r="15" fill="#ffffff"/>
+<text x="755.275" y="197.86" font-size="17" fill="#000000">L</text>
+<line x1="767.0" y1="236.0" x2="743.55" y2="323.5" stroke="#000000" stroke-width="2"/>
+<circle cx="755.275" cy="279.75" r="15" fill="#ffffff"/>
+<text x="755.275" y="285.36" font-size="17" fill="#000000">R</text>
+<line x1="743.55" y1="323.5" x2="679.5" y2="387.55" stroke="#000000" stroke-width="2"/>
+<circle cx="711.525" cy="355.525" r="15" fill="#ffffff"/>
+<text x="711.525" y="361.135" font-size="17" fill="#000000">L</text>
+<line x1="679.5" y1="387.55" x2="592.0" y2="411.0" stroke="#000000" stroke-width="2"/>
+<circle cx="635.75" cy="399.275" r="15" fill="#ffffff"/>
+<text x="635.75" y="404.885" font-size="17" fill="#000000">P</text>
+<line x1="592.0" y1="411.0" x2="504.5" y2="387.55" stroke="#000000" stroke-width="2"/>
+<circle cx="548.25" cy="399.275" r="15" fill="#ffffff"/>
+<text x="548.25" y="404.885" font-size="17" fill="#000000">L</text>
+<line x1="504.5" y1="387.55" x2="440.45" y2="323.5" stroke="#000000" stroke-width="2"/>
+<circle cx="472.475" cy="355.525" r="15" fill="#ffffff"/>
+<text x="472.475" y="361.135" font-size="17" fill="#000000">R</text>
+<line x1="440.45" y1="323.5" x2="417.0" y2="236.0" stroke="#000000" stroke-width="2"/>
+<circle cx="428.725" cy="279.75" r="15" fill="#ffffff"/>
+<text x="428.725" y="285.36" font-size="17" fill="#000000">L</text>
+<line x1="417.0" y1="236.0" x2="440.45" y2="148.5" stroke="#000000" stroke-width="2"/>
+<circle cx="428.725" cy="192.25" r="15" fill="#ffffff"/>
+<text x="428.725" y="197.86" font-size="17" fill="#000000">R</text>
+<line x1="440.45" y1="148.5" x2="504.5" y2="84.45" stroke="#000000" stroke-width="2"/>
+<circle cx="472.475" cy="116.475" r="15" fill="#ffffff"/>
+<text x="472.475" y="122.085" font-size="17" fill="#000000">L</text>
+<circle cx="592.0" cy="61.0" r="23" fill="#000000"/>
+<circle cx="592.0" cy="61.0" r="21.5" fill="#000000"/>
+<text x="592.0" y="66.94" font-size="18" fill="#ffffff">C</text>
+<circle cx="679.5" cy="84.45" r="23" fill="#000000"/>
+<circle cx="679.5" cy="84.45" r="21.5" fill="#ffffff"/>
+<text x="679.5" y="90.39" font-size="18" fill="#000000">Em</text>
+<circle cx="743.55" cy="148.5" r="23" fill="#000000"/>
+<circle cx="743.55" cy="148.5" r="21.5" fill="#000000"/>
+<text x="743.55" y="154.44" font-size="18" fill="#ffffff">G</text>
+<circle cx="767.0" cy="236.0" r="23" fill="#000000"/>
+<circle cx="767.0" cy="236.0" r="21.5" fill="#ffffff"/>
+<text x="767.0" y="241.94" font-size="18" fill="#000000">Bm</text>
+<circle cx="743.55" cy="323.5" r="23" fill="#000000"/>
+<circle cx="743.55" cy="323.5" r="21.5" fill="#000000"/>
+<text x="743.55" y="329.44" font-size="18" fill="#ffffff">D</text>
+<circle cx="679.5" cy="387.55" r="23" fill="#000000"/>
+<circle cx="679.5" cy="387.55" r="21.5" fill="#ffffff"/>
+<text x="679.5" y="392.17" font-size="14" fill="#000000">F♯m</text>
+<circle cx="592.0" cy="411.0" r="23" fill="#000000"/>
+<circle cx="592.0" cy="411.0" r="21.5" fill="#000000"/>
+<text x="592.0" y="416.94" font-size="18" fill="#ffffff">F♯</text>
+<circle cx="504.5" cy="387.55" r="23" fill="#000000"/>
+<circle cx="504.5" cy="387.55" r="21.5" fill="#ffffff"/>
+<text x="504.5" y="392.17" font-size="14" fill="#000000">B♭m</text>
+<circle cx="440.45" cy="323.5" r="23" fill="#000000"/>
+<circle cx="440.45" cy="323.5" r="21.5" fill="#000000"/>
+<text x="440.45" y="329.44" font-size="18" fill="#ffffff">D♭</text>
+<circle cx="417.0" cy="236.0" r="23" fill="#000000"/>
+<circle cx="417.0" cy="236.0" r="21.5" fill="#ffffff"/>
+<text x="417.0" y="241.94" font-size="18" fill="#000000">Fm</text>
+<circle cx="440.45" cy="148.5" r="23" fill="#000000"/>
+<circle cx="440.45" cy="148.5" r="21.5" fill="#000000"/>
+<text x="440.45" y="154.44" font-size="18" fill="#ffffff">A♭</text>
+<circle cx="504.5" cy="84.45" r="23" fill="#000000"/>
+<circle cx="504.5" cy="84.45" r="21.5" fill="#ffffff"/>
+<text x="504.5" y="90.39" font-size="18" fill="#000000">Cm</text>
+</svg>

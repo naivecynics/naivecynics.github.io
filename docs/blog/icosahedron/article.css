@@ -1,0 +1,16 @@
+.icosahedron :is(h2,h3,span[id]) { scroll-margin-top: 5rem; }
+.icosahedron :is(.wide,.equation,.plot) { display: block; overflow-x: auto; }
+.icosahedron .equation { margin-block: 1rem; }
+.icosahedron :is(img,iframe) { display: block; width: 100%; border: 0; }
+.icosahedron iframe { height: 370px; }
+.icosahedron :is(figcaption,.numbering) { font-size: .875rem; opacity: .8; }
+.icosahedron .dice { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); grid-template-rows: repeat(2,auto); grid-auto-flow: column; gap: 1rem; text-align: center; font-size: .9rem; }
+.icosahedron .dice iframe { height: 302px; }
+.icosahedron table { width: 100%; white-space: nowrap; }
+.icosahedron :is(td,th) { padding: .4rem; border-bottom: 1px solid var(--global-divider-color); }
+.icosahedron ol { overflow-wrap: anywhere; }
+html[data-theme="dark"] .icosahedron :is(img,iframe) { filter: invert(1); mix-blend-mode: screen; }
+@media (max-width: 680px) {
+  .icosahedron .plot img { min-width: 510px; }
+  .icosahedron .dice { grid-template-columns: 1fr; grid-template-rows: auto; grid-auto-flow: row; }
+}
