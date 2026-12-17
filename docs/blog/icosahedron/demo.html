@@ -17,6 +17,7 @@ button:hover,summary:hover{text-decoration:underline;text-underline-offset:3px}
 nav{display:flex;justify-content:center}#play{display:flex;align-items:baseline;gap:.7em}#classes{color:#444;font-size:.92em}
 
 main{position:relative}
+.instrument main{padding-top:clamp(26px,8vw,36px)}
 #roll,#variant{font-size:14px;font-style:italic}
 #roll{position:absolute;right:4px;top:0}
 #variant{text-decoration:underline;text-underline-offset:3px}
@@ -64,14 +65,17 @@ function paint(){
   const points=f.map(k=>pts[k].join(',')).join(' ');
   out+='<polygon data-i="'+i+'" points="'+points+'" fill="white"/>';
   f.forEach(k=>corners.add(k));
-  if(l>.23)tags+='<text x="'+dot(c,x)*153.4+'" y="'+(-dot(c,y)*153.4)+'" font-size="'+(i===face?37:13+l*10)+'" fill="black">'+nums[i]+'</text>'
+  if(l>.23)tags+='<text x="'+dot(c,x)*153.4+'" y="'+(-dot(c,y)*153.4)+'" font-size="'+(!rolling&&i===face?37:13+l*10)+'" fill="black">'+nums[i]+'</text>'
  });
  for(let j of corners){let [a,b]=pts[j];tags+='<g transform="translate('+a+','+b+')"><text font-size="20" font-style="italic" stroke="white" stroke-width="6" stroke-linejoin="round" paint-order="stroke" fill="black">'+N[P()[j]]+'</text></g>'}
  svg.innerHTML=out+tags
 }
 function hush(){if(bus)bus.gain.setTargetAtTime(0,ctx.currentTime,.025)}
+function unlock(){
+ ctx??=new (window.AudioContext||window.webkitAudioContext)();ctx.resume()
+}
 function sound(notes=pitch(face)){
- ctx??=new AudioContext();ctx.resume();hush();bus=ctx.createGain();bus.gain.value=.34;bus.connect(ctx.destination);
+ unlock();hush();bus=ctx.createGain();bus.gain.value=.34;bus.connect(ctx.destination);
  notes.forEach(k=>{
  let id='nylon'+k;
  if(!cache[id]){let raw=atob(data[id]),buf=ctx.createBuffer(1,raw.length/2,22050),ch=buf.getChannelData(0);
@@ -82,6 +86,7 @@ function sound(notes=pitch(face)){
 
 const query=new URLSearchParams(location.search),zh=query.has('zh'),mini=query.has('row')
 document.body.classList.toggle('mini',mini)
+document.body.classList.toggle('instrument',!mini&&!query.has('tonnetz'))
 document.documentElement.lang=zh?'zh-Hans':'en'
 $('#play').title=zh?'重听':'Replay'
 $('#roll').textContent=zh?'掷骰':'Roll'
@@ -101,16 +106,61 @@ function ui(){
  $('#classes').title='{'+pcs.join(', ')+'}'
  paint()
 }
-function choose(i){face=i;ui();turn();sound()}
+let rolling=false
+function stopRoll(){
+ if(!rolling)return
+ cancelAnimationFrame(frame)
+ rolling=false
+ svg.style.transform=''
+ paint()
+}
+function silence(){stopRoll();hush()}
+function spin(v,axis,a){
+ const c=Math.cos(a),s=Math.sin(a),w=cross(axis,v),d=dot(axis,v)*(1-c)
+ return v.map((k,i)=>k*c+w[i]*s+axis[i]*d)
+}
+function roll(){
+ const result=Math.floor(Math.random()*20)
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){choose(result);return}
+ stopRoll();cancelAnimationFrame(frame);drag=null;unlock();hush()
+ const from=z,up=y,to=center(result),angle=Math.acos(Math.max(-1,Math.min(1,dot(from,to))))
+ const axis=Math.abs(dot(from,to))>.999999999?up:unit(cross(from,to))
+ const dir=Math.random()<.5?-1:1,twist=dir*(1.3+Math.random()*2.4)
+ const distance=angle+Math.PI*2*(Math.random()<.5?1:2)
+ const start=performance.now()
+ rolling=true
+ function tick(now){
+  const t=Math.max(0,(now-start)/1000)
+  if(t>=.91){
+   rolling=false;svg.style.transform=''
+   face=result;z=to;x=unit(cross(spin(spin(up,axis,angle),to,twist),z));y=cross(z,x)
+   ui();sound();return
+  }
+  // Successively shorter ballistic arcs, losing angular speed on contact.
+  const [a,b,h,p,q]=t<.48?[0,.48,1,0,.82]:t<.70?[.48,.70,.21,.82,.97]:[.70,.91,.045,.97,1]
+  const u=(t-a)/(b-a),lift=4*h*u*(1-u)
+  const f=p+(q-p)*(b===.91?1-(1-u)**3:u)
+  const rock=b===.91?.095*Math.sin(2*Math.PI*u)*(1-u):0
+  const travel=distance*f+rock
+  z=spin(from,axis,travel)
+  y=spin(spin(up,axis,travel),z,twist*f)
+  x=cross(y,z)
+  svg.style.transform='translate('+dir*4*Math.sin(2*Math.PI*f)+'%,'+(-10*lift)+'%) scale('+(1+.065*lift)+')'
+  paint();frame=requestAnimationFrame(tick)
+ }
+ frame=requestAnimationFrame(tick)
+}
+
+function choose(i){stopRoll();face=i;ui();turn();sound()}
 $('#play').onclick=()=>choose(face)
-$('#roll').onclick=()=>choose(Math.floor(Math.random()*20))
+$('#roll').onclick=roll
 $('#variant').onclick=()=>{
  variant=(variant+1)%groups[slot].length
  items[slot]=groups[slot][variant]
  choose(face)
 }
-document.onkeydown=e=>{if(e.key==='Escape')hush()}
-window.addEventListener('pagehide',hush);document.onvisibilitychange=()=>{if(document.hidden)hush()}
+document.onkeydown=e=>{if(e.key==='Escape')silence()}
+window.addEventListener('pagehide',silence);document.onvisibilitychange=()=>{if(document.hidden)silence()}
 function rotate(dx,dy){
  const angle=Math.hypot(dx,dy)
  if(!angle)return
@@ -124,6 +174,7 @@ function rotate(dx,dy){
 }
 svg.onpointerdown=e=>{
  if(e.button!==0||drag)return
+ stopRoll()
  cancelAnimationFrame(frame)
  svg.setPointerCapture(e.pointerId)
  drag={id:e.pointerId,a:e.clientX,b:e.clientY,i:e.target.dataset.i,t:e.timeStamp,vx:0,vy:0,
@@ -158,7 +209,7 @@ svg.onpointerup=e=>{
 }
 svg.onlostpointercapture=svg.onpointercancel=e=>{if(drag?.id===e.pointerId)drag=null}
 function loadExample(){
- cancelAnimationFrame(frame);drag=null;hush()
+ stopRoll();cancelAnimationFrame(frame);drag=null;hush()
  slot=({trees:0,row6:5,cycle:1,ten:3,eight:4,type1:5,'12A':0,'12B':1,'10C':3,'8B':4})[location.hash.slice(1)]??(Number(query.get('row'))-1)
  if(!Number.isInteger(slot)||!groups[slot])slot=1
  variant=0;items[slot]=groups[slot][0]
