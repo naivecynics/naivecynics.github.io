@@ -8,7 +8,7 @@
 <script src="/assets/js/profile-theme.js"></script>
 <link rel="stylesheet" href="/assets/css/tailwind.css">
 <link rel="stylesheet" href="/assets/css/main.css">
-<link rel="stylesheet" href="/assets/css/profile.css?v=12">
+<link rel="stylesheet" href="/assets/css/profile.css?v=14">
 
   </head>
 
@@ -157,6 +157,63 @@
   </header>
   <p>I play piano and enjoy making music with friends. While on exchange at HKUST, I took a composition course with Ilari Kaila. Chamber groups I played with won first prize in the China's 7th National University Student Art Exhibition and second prize at the Greater Bay Area College Student Art Festival.</p>
   <p>In 2023, I volunteered in Lianping, where I taught introductory music and acoustics to primary school students. I've also tutored children in piano and music theory.</p>
+  <div class="music-photos">
+
+<figure
+
+>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+
+    <img
+      src="/assets/img/mahler-quartet.webp"
+
+        width="1200"
+
+        height="800"
+
+        alt="Langchu at the piano with a violinist, violist and cellist performing Mahler's Piano Quartet."
+
+      onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"
+    >
+  </picture>
+
+    <figcaption class="caption">SUSTech, Shenzhen</figcaption>
+
+</figure>
+
+<figure
+
+>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+
+    <img
+      src="/assets/img/lianping-music-class.webp"
+
+        width="1200"
+
+        height="800"
+
+        alt="Langchu pointing to a frequency spectrum during a music and acoustics lesson in Lianping."
+
+      onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"
+    >
+  </picture>
+
+    <figcaption class="caption">Lianping, Guangdong</figcaption>
+
+</figure>
+
+  </div>
   <h2 class="performances-heading">performances</h2>
   
   <ul class="project-list performances-list">
@@ -164,7 +221,9 @@
       <li>
         <time datetime="2024">2024</time>
         <div>
-          <h3><a href="https://youtu.be/nnQLO21VEGA">Gustav Mahler: Piano Quartet in A Minor</a></h3>
+          <h3 class="performance-title">
+            <a href="https://youtu.be/nnQLO21VEGA">Gustav Mahler: <cite>Piano Quartet in A Minor</cite></a>
+          </h3>
           <p class="work-summary">Chamber music performance as pianist in Gustav Mahler’s Piano Quartet in A Minor.</p>
         </div>
       </li>
@@ -172,7 +231,9 @@
       <li>
         <time datetime="2023-12-29">2023</time>
         <div>
-          <h3><a href="https://www.bilibili.com/video/BV1HspFz1Ere/">Rachmaninoff: Two Pieces for Piano Six Hands, No. 2</a></h3>
+          <h3 class="performance-title">
+            <a href="https://www.bilibili.com/video/BV1HspFz1Ere/">Rachmaninoff: <cite>Two Pieces for Piano Six Hands, No. 2</cite></a>
+          </h3>
           <p class="work-summary">Piano six hands with Zongchen Duan and Zhuotong Liu at the 2023 Steinway Garden Concert, with the SUSTech Piano Club.</p>
         </div>
       </li>

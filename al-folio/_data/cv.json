@@ -115,6 +115,8 @@
   "portfolio": [
     {
       "name": "Gustav Mahler: Piano Quartet in A Minor",
+      "composer": "Gustav Mahler",
+      "workTitle": "Piano Quartet in A Minor",
       "category": "music",
       "date": "2024",
       "url": "https://youtu.be/nnQLO21VEGA",

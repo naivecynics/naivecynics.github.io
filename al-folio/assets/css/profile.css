@@ -185,6 +185,28 @@ html[data-theme="dark"] .profile-theme-icon::before {
   font-weight: 600;
 }
 
+.music-photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 1.5rem 0 1.75rem;
+}
+
+.music-photos figure { margin: 0; }
+
+.music-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.music-photos .caption {
+  margin: .4rem 0 0;
+  color: color-mix(in srgb, var(--global-text-color-light) 85%, var(--global-text-color));
+  text-align: left;
+}
+
 .performances-heading {
   margin-bottom: 0;
   font-size: 1.375rem;
@@ -192,6 +214,8 @@ html[data-theme="dark"] .profile-theme-icon::before {
 
 .performances-list { margin-top: .5rem; }
 .performances-list > li:first-child { padding-top: .375rem; }
+.performances-list .performance-title { font-weight: 400; }
+.performance-title cite { font-style: italic; }
 
 .project-list > .project-with-thumbnail {
   grid-template-columns: 7.5rem minmax(0, 1fr);
@@ -364,6 +388,7 @@ html[data-theme="dark"] .repo-page {
 
 @media (max-width: 575px) {
   .terminal-preview { font-size: .6rem; }
+  .music-photos { grid-template-columns: minmax(0, 1fr); }
   .repo-grid { grid-template-columns: minmax(0, 1fr); }
   .repo-account-stats { flex-basis: 100%; margin-left: 0; }
 
